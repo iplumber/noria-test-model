@@ -1,0 +1,7 @@
+.DS_Store
+*.swp
+*~
+
+# 超过 GitHub 单文件 100 MB 上限，仅保留本地（可用 EPANET3_TEST_MODEL 指向本目录）
+inp/可计算 算例管网 inp/490000.inp
+inp/算例管网 inp/1000000.inp
