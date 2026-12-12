@@ -1,0 +1,175 @@
+[TITLE]
+
+  Grid 4x4 dual-reservoir (400.enp pattern)
+
+exported by noria (1.0)
+
+[JUNCTIONS]
+;ID              	Elev        	Demand      	Pattern         
+J_0_0           	           0	          30	                	;
+J_0_1           	           0	          30	                	;
+J_0_2           	           0	          30	                	;
+J_0_3           	           0	          30	                	;
+J_1_0           	           0	          30	                	;
+J_1_1           	           0	          30	                	;
+J_1_2           	           0	          30	                	;
+J_1_3           	           0	          30	                	;
+J_2_0           	           0	          30	                	;
+J_2_1           	           0	          30	                	;
+J_2_2           	           0	          30	                	;
+J_2_3           	           0	          30	                	;
+J_3_0           	           0	          30	                	;
+J_3_1           	           0	          30	                	;
+J_3_2           	           0	          30	                	;
+J_3_3           	           0	          30	                	;
+
+[RESERVOIRS]
+;ID              	Head        	Pattern         
+R00001          	          20	                	;
+R1              	          20	                	;
+
+[TANKS]
+;ID              	Elevation   	InitLevel   	MinLevel    	MaxLevel    	Diameter    	MinVol      	VolCurve        	Overflow
+
+[PIPES]
+;ID              	Node1           	Node2           	Length      	Diameter    	Roughness   	MinorLoss   	Status
+P_Row_0_Col_0_1 	J_0_0           	J_0_1           	          10         300         110           0	Open	;
+P_Row_0_Col_1_2 	J_0_1           	J_0_2           	          10         300         110           0	Open	;
+P_Row_0_Col_2_3 	J_0_2           	J_0_3           	          10         300         110           0	Open	;
+P_Row_1_Col_0_1 	J_1_0           	J_1_1           	          10         300         110           0	Open	;
+P_Row_1_Col_1_2 	J_1_1           	J_1_2           	          10         300         110           0	Open	;
+P_Row_1_Col_2_3 	J_1_2           	J_1_3           	          10         300         110           0	Open	;
+P_Row_2_Col_0_1 	J_2_0           	J_2_1           	          10         300         110           0	Open	;
+P_Row_2_Col_1_2 	J_2_1           	J_2_2           	          10         300         110           0	Open	;
+P_Row_2_Col_2_3 	J_2_2           	J_2_3           	          10         300         110           0	Open	;
+P_Row_3_Col_0_1 	J_3_0           	J_3_1           	          10         300         110           0	Open	;
+P_Row_3_Col_1_2 	J_3_1           	J_3_2           	          10         300         110           0	Open	;
+P_Row_3_Col_2_3 	J_3_2           	J_3_3           	          10         300         110           0	Open	;
+P_Col_0_Row_0_1 	J_0_0           	J_1_0           	          10         300         110           0	Open	;
+P_Col_0_Row_1_2 	J_1_0           	J_2_0           	          10         300         110           0	Open	;
+P_Col_0_Row_2_3 	J_2_0           	J_3_0           	          10         300         110           0	Open	;
+P_Col_1_Row_0_1 	J_0_1           	J_1_1           	          10         300         110           0	Open	;
+P_Col_1_Row_1_2 	J_1_1           	J_2_1           	          10         300         110           0	Open	;
+P_Col_1_Row_2_3 	J_2_1           	J_3_1           	          10         300         110           0	Open	;
+P_Col_2_Row_0_1 	J_0_2           	J_1_2           	          10         300         110           0	Open	;
+P_Col_2_Row_1_2 	J_1_2           	J_2_2           	          10         300         110           0	Open	;
+P_Col_2_Row_2_3 	J_2_2           	J_3_2           	          10         300         110           0	Open	;
+P_Col_3_Row_0_1 	J_0_3           	J_1_3           	          10         300         110           0	Open	;
+P_Col_3_Row_1_2 	J_1_3           	J_2_3           	          10         300         110           0	Open	;
+P_Col_3_Row_2_3 	J_2_3           	J_3_3           	          10         300         110           0	Open	;
+P00760          	R00001          	J_0_0           	          10        1000         110           0	Open	;
+P1              	J_3_3           	R1              	          10        1000         110           0	Open	;
+
+[PUMPS]
+;ID              	Node1           	Node2           	Parameters
+
+[VALVES]
+;ID              	Node1           	Node2           	Diameter    	Type	Setting     	MinorLoss   
+
+[TAGS]
+
+[DEMANDS]
+;Junction        	Demand      	Pattern         	Category
+
+[STATUS]
+;ID              	Status/Setting
+
+[PATTERNS]
+;ID              	Multipliers
+
+[CURVES]
+;ID              	X-Value     	Y-Value
+
+[CONTROLS]
+
+[RULES]
+
+[ENERGY]
+GLOBAL EFFICIENCY         0.75
+GLOBAL PRICE              0
+DEMAND CHARGE             0
+
+[EMITTERS]
+;Junction        	Coefficient
+
+[QUALITY]
+;Node            	InitQual
+
+[SOURCES]
+;Node            	Type        	Quality     	Pattern
+
+[REACTIONS]
+ORDER BULK                1
+ORDER WALL                1
+ORDER TANK                1
+GLOBAL BULK               0
+GLOBAL WALL               0
+LIMITING POTENTIAL        0
+ROUGHNESS CORRELATION     0
+
+[TIMES]
+Duration                  0:10:00
+Hydraulic Timestep        0:01:00
+Quality Timestep          0:01:00
+Rule Timestep             0:01:00
+Pattern Timestep          0:01:00
+Pattern Start             0:00:00
+Report Timestep           0:01:00
+Report Start              0:00:00
+Start ClockTime           0:00:00
+Statistic                 None
+
+[REPORT]
+SUMMARY                   YES
+
+[OPTIONS]
+Units              CMH
+Headloss           H-W
+Specific Gravity   1
+Viscosity          1
+Trials             40
+Accuracy           0.001
+CHECKFREQ          2
+MAXCHECK           10
+DAMPLIMIT          0
+Unbalanced         Continue 10
+Pattern            1
+Demand Multiplier  1
+Emitter Exponent   0.5
+Quality            NONE
+Diffusivity        1
+Tolerance          0.01
+
+[MIXING]
+;Tank            	Model
+
+[COORDINATES]
+;Node            	X-Coord           	Y-Coord
+J_0_0           	                 0                 0
+J_0_1           	                10                 0
+J_0_2           	                20                 0
+J_0_3           	                30                 0
+J_1_0           	                 0                10
+J_1_1           	                10                10
+J_1_2           	                20                10
+J_1_3           	                30                10
+J_2_0           	                 0                20
+J_2_1           	                10                20
+J_2_2           	                20                20
+J_2_3           	                30                20
+J_3_0           	                 0                30
+J_3_1           	                10                30
+J_3_2           	                20                30
+J_3_3           	                30                30
+R00001          	               -10                 0
+R1              	                40                30
+
+[VERTICES]
+;Link            	X-Coord           	Y-Coord
+
+[LABELS]
+;X-Coord             Y-Coord             Label & Anchor Node
+
+[BACKDROP]
+
+[END]

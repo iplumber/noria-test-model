@@ -10,7 +10,8 @@ testModel/
 │   ├── Epanet 管网/           # EPANET 官方示范（net1–net4、any1）
 │   ├── 可计算 算例管网 inp/   # 可跑水力的大中型算例
 │   └── 算例管网 inp/          # 规模/压力测试用例（部分仅适合载入与渲染）
-└── enp/          # .enp 工程（Noria SQLite 项目）
+├── enp/          # .enp 工程（Noria SQLite 项目）
+└── resualttest/  # Windows 引擎对照用的 9 份 .inp
 ```
 
 ## 与主仓库配合

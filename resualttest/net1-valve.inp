@@ -1,0 +1,181 @@
+[TITLE]
+
+     EPANET Example Network 1
+    A simple example of modeling chlorine decay. Both bulk and
+    wall reactions are included.
+  exported by noria (1.0)
+
+exported by noria (1.0)
+
+[JUNCTIONS]
+;ID              	Elev        	Demand      	Pattern         
+10              	         710	           0	                	;
+11              	         710	         150	                	;
+12              	         700	         150	                	;
+13              	         695	         100	                	;
+21              	         700	         150	                	;
+22              	         695	         200	                	;
+23              	         690	         150	                	;
+31              	         700	         100	                	;
+32              	         710	         100	                	;
+J1              	           0	           0	                	;
+J2              	           0	           0	                	;
+
+[RESERVOIRS]
+;ID              	Head        	Pattern         
+9               	         800	                	;
+
+[TANKS]
+;ID              	Elevation   	InitLevel   	MinLevel    	MaxLevel    	Diameter    	MinVol      	VolCurve        	Overflow
+2               	         850         120         100         150       50.50   200296.17		                               	;
+
+[PIPES]
+;ID              	Node1           	Node2           	Length      	Diameter    	Roughness   	MinorLoss   	Status
+11              	11              	12              	        5280          14         100           0	Open	;
+12              	12              	13              	        5280          10         100           0	Open	;
+21              	21              	22              	        5280          10         100           0	Open	;
+22              	22              	23              	        5280          12         100           0	Open	;
+31              	31              	32              	        5280           6         100           0	Open	;
+111             	11              	21              	        5280          10         100           0	Open	;
+112             	12              	22              	        5280          12         100           0	Open	;
+113             	13              	23              	        5280           8         100           0	Open	;
+121             	21              	31              	        5280           8         100           0	Open	;
+122             	22              	32              	        5280           6         100           0	Open	;
+P1              	J1              	11              	        8.87          10         100           0	Open	;
+P2              	J2              	12              	       18.78          10         100           0	Open	;
+
+[PUMPS]
+;ID              	Node1           	Node2           	Parameters
+9               	9               	10              		HEAD    	1               	;
+
+[VALVES]
+;ID              	Node1           	Node2           	Diameter    	Type	Setting     	MinorLoss   
+V1              	10              	J1              	          10	PBV                0	;
+V2              	2               	J2              	          10	PBV                0	;
+
+[TAGS]
+
+[DEMANDS]
+;Junction        	Demand      	Pattern         	Category
+
+[STATUS]
+;ID              	Status/Setting
+
+[PATTERNS]
+;ID              	Multipliers
+1                            1        1.20        1.40        1.60        1.40
+1                         1.20           1        0.80        0.60        0.40
+1                         0.60        0.80
+
+
+[CURVES]
+;ID              	X-Value     	Y-Value
+1                         1500         250
+
+[CONTROLS]
+Link 9 OPEN IF NODE 2 BELOW 110
+Link 9 CLOSED IF NODE 2 ABOVE 140
+
+[RULES]
+
+[ENERGY]
+GLOBAL EFFICIENCY         75
+GLOBAL PRICE              0
+DEMAND CHARGE             0
+
+[EMITTERS]
+;Junction        	Coefficient
+
+[QUALITY]
+;Node            	InitQual
+10              	        0.50
+11              	        0.50
+12              	        0.50
+13              	        0.50
+21              	        0.50
+22              	        0.50
+23              	        0.50
+31              	        0.50
+32              	        0.50
+9               	           1
+2               	           1
+
+[SOURCES]
+;Node            	Type        	Quality     	Pattern
+
+[REACTIONS]
+ORDER BULK                1
+ORDER WALL                1
+ORDER TANK                1
+GLOBAL BULK               -0.5
+GLOBAL WALL               -1
+LIMITING POTENTIAL        0
+ROUGHNESS CORRELATION     0
+BULK      P1               -1000000000
+WALL      P1               -1000000000
+BULK      P2               -1000000000
+WALL      P2               -1000000000
+
+[TIMES]
+Duration                  24:00:00
+Hydraulic Timestep        1:00:00
+Quality Timestep          0:05:00
+Rule Timestep             0:05:00
+Pattern Timestep          2:00:00
+Pattern Start             0:00:00
+Report Timestep           1:00:00
+Report Start              0:00:00
+Start ClockTime           0:00:00
+Statistic                 None
+
+[REPORT]
+SUMMARY                   YES
+STATUS                    YES
+
+[OPTIONS]
+Units              GPM
+Headloss           H-W
+Specific Gravity   1
+Viscosity          1
+Trials             40
+Accuracy           0.001
+CHECKFREQ          2
+MAXCHECK           10
+DAMPLIMIT          0
+Unbalanced         Continue 10
+Pattern            1
+Demand Multiplier  1
+Emitter Exponent   0.5
+Quality            Chlorine mg/L
+Diffusivity        1
+Tolerance          0.01
+
+[MIXING]
+;Tank            	Model
+2               	MIXED       	           0
+
+[COORDINATES]
+;Node            	X-Coord           	Y-Coord
+10              	                20                70
+11              	                30                70
+12              	                50                70
+13              	                70                70
+21              	                30                40
+22              	                50                40
+23              	                70                40
+31              	                30                10
+32              	                50                10
+J1              	            22.090            74.003
+J2              	            52.406            88.627
+9               	                10                70
+2               	                50                90
+
+[VERTICES]
+;Link            	X-Coord           	Y-Coord
+
+[LABELS]
+;X-Coord             Y-Coord             Label & Anchor Node
+
+[BACKDROP]
+
+[END]
