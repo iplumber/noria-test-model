@@ -1,0 +1,41 @@
+{
+  "epanetLinkIdByFlowModelId": {
+    "BAL": "BAL",
+    "INLET": "INLET",
+    "INLET2": "INLET2",
+    "P006": "P006",
+    "P010": "P010",
+    "P015": "P015",
+    "P026": "P026",
+    "P027": "P027",
+    "P032": "P032",
+    "P035": "P035",
+    "P041": "P041",
+    "P046": "P046",
+    "P051": "P051",
+    "P055": "P055",
+    "P070": "P070",
+    "P071": "P071",
+    "P074B": "P074B",
+    "P083": "P083",
+    "P087": "P087",
+    "P106B": "P106B",
+    "P131": "P131",
+    "P133": "P133",
+    "TRUNK": "TRUNK"
+  },
+  "epanetNodeIdByPressureModelId": {
+    "DN_N": "DN_N",
+    "DN_S": "DN_S",
+    "J1939924901": "J1939924901",
+    "J2032541091": "J2032541091",
+    "J2032644252": "J2032644252",
+    "J7432437673": "J7432437673",
+    "J7433588793": "J7433588793",
+    "J7771908322": "J7771908322",
+    "OUT": "OUT",
+    "SW": "SW"
+  },
+  "flowDeviceCSVFileName": "flow-devices.csv",
+  "pressureDeviceCSVFileName": "pressure-devices.csv"
+}

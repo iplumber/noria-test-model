@@ -1,0 +1,5 @@
+demand_m3d,engine,supply_m3d,max_vs_pipe_m,max_vs_pipe_Lps,max_loss_error_m,max_between_engines_m,max_between_engines_Lps
+6000,ep22,6000.003543,4.6e-05,0.000392,2e-06,4.2e-05,0.000319
+6000,ep30,6000.000007,2e-06,2.2e-05,2e-06,4.2e-05,0.000319
+15000,ep22,15000.004015,8.2e-05,0.000367,1.7e-05,6.9e-05,0.000324
+15000,ep30,14999.999954,3e-06,2.2e-05,1.7e-05,6.9e-05,0.000324

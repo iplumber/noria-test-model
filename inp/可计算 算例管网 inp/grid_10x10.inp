@@ -1,0 +1,434 @@
+[TITLE]
+Grid 10x10 dual-reservoir (400.enp pattern)
+
+[JUNCTIONS]
+;ID                 Elev            Demand          Pattern
+ J_0_0              0               30                                  ;
+ J_0_1              0               30                                  ;
+ J_0_2              0               30                                  ;
+ J_0_3              0               30                                  ;
+ J_0_4              0               30                                  ;
+ J_0_5              0               30                                  ;
+ J_0_6              0               30                                  ;
+ J_0_7              0               30                                  ;
+ J_0_8              0               30                                  ;
+ J_0_9              0               30                                  ;
+ J_1_0              0               30                                  ;
+ J_1_1              0               30                                  ;
+ J_1_2              0               30                                  ;
+ J_1_3              0               30                                  ;
+ J_1_4              0               30                                  ;
+ J_1_5              0               30                                  ;
+ J_1_6              0               30                                  ;
+ J_1_7              0               30                                  ;
+ J_1_8              0               30                                  ;
+ J_1_9              0               30                                  ;
+ J_2_0              0               30                                  ;
+ J_2_1              0               30                                  ;
+ J_2_2              0               30                                  ;
+ J_2_3              0               30                                  ;
+ J_2_4              0               30                                  ;
+ J_2_5              0               30                                  ;
+ J_2_6              0               30                                  ;
+ J_2_7              0               30                                  ;
+ J_2_8              0               30                                  ;
+ J_2_9              0               30                                  ;
+ J_3_0              0               30                                  ;
+ J_3_1              0               30                                  ;
+ J_3_2              0               30                                  ;
+ J_3_3              0               30                                  ;
+ J_3_4              0               30                                  ;
+ J_3_5              0               30                                  ;
+ J_3_6              0               30                                  ;
+ J_3_7              0               30                                  ;
+ J_3_8              0               30                                  ;
+ J_3_9              0               30                                  ;
+ J_4_0              0               30                                  ;
+ J_4_1              0               30                                  ;
+ J_4_2              0               30                                  ;
+ J_4_3              0               30                                  ;
+ J_4_4              0               30                                  ;
+ J_4_5              0               30                                  ;
+ J_4_6              0               30                                  ;
+ J_4_7              0               30                                  ;
+ J_4_8              0               30                                  ;
+ J_4_9              0               30                                  ;
+ J_5_0              0               30                                  ;
+ J_5_1              0               30                                  ;
+ J_5_2              0               30                                  ;
+ J_5_3              0               30                                  ;
+ J_5_4              0               30                                  ;
+ J_5_5              0               30                                  ;
+ J_5_6              0               30                                  ;
+ J_5_7              0               30                                  ;
+ J_5_8              0               30                                  ;
+ J_5_9              0               30                                  ;
+ J_6_0              0               30                                  ;
+ J_6_1              0               30                                  ;
+ J_6_2              0               30                                  ;
+ J_6_3              0               30                                  ;
+ J_6_4              0               30                                  ;
+ J_6_5              0               30                                  ;
+ J_6_6              0               30                                  ;
+ J_6_7              0               30                                  ;
+ J_6_8              0               30                                  ;
+ J_6_9              0               30                                  ;
+ J_7_0              0               30                                  ;
+ J_7_1              0               30                                  ;
+ J_7_2              0               30                                  ;
+ J_7_3              0               30                                  ;
+ J_7_4              0               30                                  ;
+ J_7_5              0               30                                  ;
+ J_7_6              0               30                                  ;
+ J_7_7              0               30                                  ;
+ J_7_8              0               30                                  ;
+ J_7_9              0               30                                  ;
+ J_8_0              0               30                                  ;
+ J_8_1              0               30                                  ;
+ J_8_2              0               30                                  ;
+ J_8_3              0               30                                  ;
+ J_8_4              0               30                                  ;
+ J_8_5              0               30                                  ;
+ J_8_6              0               30                                  ;
+ J_8_7              0               30                                  ;
+ J_8_8              0               30                                  ;
+ J_8_9              0               30                                  ;
+ J_9_0              0               30                                  ;
+ J_9_1              0               30                                  ;
+ J_9_2              0               30                                  ;
+ J_9_3              0               30                                  ;
+ J_9_4              0               30                                  ;
+ J_9_5              0               30                                  ;
+ J_9_6              0               30                                  ;
+ J_9_7              0               30                                  ;
+ J_9_8              0               30                                  ;
+ J_9_9              0               30                                  ;
+
+[RESERVOIRS]
+;ID                 Head            Pattern
+ R00001             20                                  ;
+ R1                 20                                  ;
+
+[PIPES]
+;ID                 Node1               Node2               Length          Diameter        Roughness       MinorLoss       Status
+ P_Row_0_Col_0_1    J_0_0               J_0_1               10              300             110             0               Open   ;
+ P_Row_0_Col_1_2    J_0_1               J_0_2               10              300             110             0               Open   ;
+ P_Row_0_Col_2_3    J_0_2               J_0_3               10              300             110             0               Open   ;
+ P_Row_0_Col_3_4    J_0_3               J_0_4               10              300             110             0               Open   ;
+ P_Row_0_Col_4_5    J_0_4               J_0_5               10              300             110             0               Open   ;
+ P_Row_0_Col_5_6    J_0_5               J_0_6               10              300             110             0               Open   ;
+ P_Row_0_Col_6_7    J_0_6               J_0_7               10              300             110             0               Open   ;
+ P_Row_0_Col_7_8    J_0_7               J_0_8               10              300             110             0               Open   ;
+ P_Row_0_Col_8_9    J_0_8               J_0_9               10              300             110             0               Open   ;
+ P_Row_1_Col_0_1    J_1_0               J_1_1               10              300             110             0               Open   ;
+ P_Row_1_Col_1_2    J_1_1               J_1_2               10              300             110             0               Open   ;
+ P_Row_1_Col_2_3    J_1_2               J_1_3               10              300             110             0               Open   ;
+ P_Row_1_Col_3_4    J_1_3               J_1_4               10              300             110             0               Open   ;
+ P_Row_1_Col_4_5    J_1_4               J_1_5               10              300             110             0               Open   ;
+ P_Row_1_Col_5_6    J_1_5               J_1_6               10              300             110             0               Open   ;
+ P_Row_1_Col_6_7    J_1_6               J_1_7               10              300             110             0               Open   ;
+ P_Row_1_Col_7_8    J_1_7               J_1_8               10              300             110             0               Open   ;
+ P_Row_1_Col_8_9    J_1_8               J_1_9               10              300             110             0               Open   ;
+ P_Row_2_Col_0_1    J_2_0               J_2_1               10              300             110             0               Open   ;
+ P_Row_2_Col_1_2    J_2_1               J_2_2               10              300             110             0               Open   ;
+ P_Row_2_Col_2_3    J_2_2               J_2_3               10              300             110             0               Open   ;
+ P_Row_2_Col_3_4    J_2_3               J_2_4               10              300             110             0               Open   ;
+ P_Row_2_Col_4_5    J_2_4               J_2_5               10              300             110             0               Open   ;
+ P_Row_2_Col_5_6    J_2_5               J_2_6               10              300             110             0               Open   ;
+ P_Row_2_Col_6_7    J_2_6               J_2_7               10              300             110             0               Open   ;
+ P_Row_2_Col_7_8    J_2_7               J_2_8               10              300             110             0               Open   ;
+ P_Row_2_Col_8_9    J_2_8               J_2_9               10              300             110             0               Open   ;
+ P_Row_3_Col_0_1    J_3_0               J_3_1               10              300             110             0               Open   ;
+ P_Row_3_Col_1_2    J_3_1               J_3_2               10              300             110             0               Open   ;
+ P_Row_3_Col_2_3    J_3_2               J_3_3               10              300             110             0               Open   ;
+ P_Row_3_Col_3_4    J_3_3               J_3_4               10              300             110             0               Open   ;
+ P_Row_3_Col_4_5    J_3_4               J_3_5               10              300             110             0               Open   ;
+ P_Row_3_Col_5_6    J_3_5               J_3_6               10              300             110             0               Open   ;
+ P_Row_3_Col_6_7    J_3_6               J_3_7               10              300             110             0               Open   ;
+ P_Row_3_Col_7_8    J_3_7               J_3_8               10              300             110             0               Open   ;
+ P_Row_3_Col_8_9    J_3_8               J_3_9               10              300             110             0               Open   ;
+ P_Row_4_Col_0_1    J_4_0               J_4_1               10              300             110             0               Open   ;
+ P_Row_4_Col_1_2    J_4_1               J_4_2               10              300             110             0               Open   ;
+ P_Row_4_Col_2_3    J_4_2               J_4_3               10              300             110             0               Open   ;
+ P_Row_4_Col_3_4    J_4_3               J_4_4               10              300             110             0               Open   ;
+ P_Row_4_Col_4_5    J_4_4               J_4_5               10              300             110             0               Open   ;
+ P_Row_4_Col_5_6    J_4_5               J_4_6               10              300             110             0               Open   ;
+ P_Row_4_Col_6_7    J_4_6               J_4_7               10              300             110             0               Open   ;
+ P_Row_4_Col_7_8    J_4_7               J_4_8               10              300             110             0               Open   ;
+ P_Row_4_Col_8_9    J_4_8               J_4_9               10              300             110             0               Open   ;
+ P_Row_5_Col_0_1    J_5_0               J_5_1               10              300             110             0               Open   ;
+ P_Row_5_Col_1_2    J_5_1               J_5_2               10              300             110             0               Open   ;
+ P_Row_5_Col_2_3    J_5_2               J_5_3               10              300             110             0               Open   ;
+ P_Row_5_Col_3_4    J_5_3               J_5_4               10              300             110             0               Open   ;
+ P_Row_5_Col_4_5    J_5_4               J_5_5               10              300             110             0               Open   ;
+ P_Row_5_Col_5_6    J_5_5               J_5_6               10              300             110             0               Open   ;
+ P_Row_5_Col_6_7    J_5_6               J_5_7               10              300             110             0               Open   ;
+ P_Row_5_Col_7_8    J_5_7               J_5_8               10              300             110             0               Open   ;
+ P_Row_5_Col_8_9    J_5_8               J_5_9               10              300             110             0               Open   ;
+ P_Row_6_Col_0_1    J_6_0               J_6_1               10              300             110             0               Open   ;
+ P_Row_6_Col_1_2    J_6_1               J_6_2               10              300             110             0               Open   ;
+ P_Row_6_Col_2_3    J_6_2               J_6_3               10              300             110             0               Open   ;
+ P_Row_6_Col_3_4    J_6_3               J_6_4               10              300             110             0               Open   ;
+ P_Row_6_Col_4_5    J_6_4               J_6_5               10              300             110             0               Open   ;
+ P_Row_6_Col_5_6    J_6_5               J_6_6               10              300             110             0               Open   ;
+ P_Row_6_Col_6_7    J_6_6               J_6_7               10              300             110             0               Open   ;
+ P_Row_6_Col_7_8    J_6_7               J_6_8               10              300             110             0               Open   ;
+ P_Row_6_Col_8_9    J_6_8               J_6_9               10              300             110             0               Open   ;
+ P_Row_7_Col_0_1    J_7_0               J_7_1               10              300             110             0               Open   ;
+ P_Row_7_Col_1_2    J_7_1               J_7_2               10              300             110             0               Open   ;
+ P_Row_7_Col_2_3    J_7_2               J_7_3               10              300             110             0               Open   ;
+ P_Row_7_Col_3_4    J_7_3               J_7_4               10              300             110             0               Open   ;
+ P_Row_7_Col_4_5    J_7_4               J_7_5               10              300             110             0               Open   ;
+ P_Row_7_Col_5_6    J_7_5               J_7_6               10              300             110             0               Open   ;
+ P_Row_7_Col_6_7    J_7_6               J_7_7               10              300             110             0               Open   ;
+ P_Row_7_Col_7_8    J_7_7               J_7_8               10              300             110             0               Open   ;
+ P_Row_7_Col_8_9    J_7_8               J_7_9               10              300             110             0               Open   ;
+ P_Row_8_Col_0_1    J_8_0               J_8_1               10              300             110             0               Open   ;
+ P_Row_8_Col_1_2    J_8_1               J_8_2               10              300             110             0               Open   ;
+ P_Row_8_Col_2_3    J_8_2               J_8_3               10              300             110             0               Open   ;
+ P_Row_8_Col_3_4    J_8_3               J_8_4               10              300             110             0               Open   ;
+ P_Row_8_Col_4_5    J_8_4               J_8_5               10              300             110             0               Open   ;
+ P_Row_8_Col_5_6    J_8_5               J_8_6               10              300             110             0               Open   ;
+ P_Row_8_Col_6_7    J_8_6               J_8_7               10              300             110             0               Open   ;
+ P_Row_8_Col_7_8    J_8_7               J_8_8               10              300             110             0               Open   ;
+ P_Row_8_Col_8_9    J_8_8               J_8_9               10              300             110             0               Open   ;
+ P_Row_9_Col_0_1    J_9_0               J_9_1               10              300             110             0               Open   ;
+ P_Row_9_Col_1_2    J_9_1               J_9_2               10              300             110             0               Open   ;
+ P_Row_9_Col_2_3    J_9_2               J_9_3               10              300             110             0               Open   ;
+ P_Row_9_Col_3_4    J_9_3               J_9_4               10              300             110             0               Open   ;
+ P_Row_9_Col_4_5    J_9_4               J_9_5               10              300             110             0               Open   ;
+ P_Row_9_Col_5_6    J_9_5               J_9_6               10              300             110             0               Open   ;
+ P_Row_9_Col_6_7    J_9_6               J_9_7               10              300             110             0               Open   ;
+ P_Row_9_Col_7_8    J_9_7               J_9_8               10              300             110             0               Open   ;
+ P_Row_9_Col_8_9    J_9_8               J_9_9               10              300             110             0               Open   ;
+ P_Col_0_Row_0_1    J_0_0               J_1_0               10              300             110             0               Open   ;
+ P_Col_0_Row_1_2    J_1_0               J_2_0               10              300             110             0               Open   ;
+ P_Col_0_Row_2_3    J_2_0               J_3_0               10              300             110             0               Open   ;
+ P_Col_0_Row_3_4    J_3_0               J_4_0               10              300             110             0               Open   ;
+ P_Col_0_Row_4_5    J_4_0               J_5_0               10              300             110             0               Open   ;
+ P_Col_0_Row_5_6    J_5_0               J_6_0               10              300             110             0               Open   ;
+ P_Col_0_Row_6_7    J_6_0               J_7_0               10              300             110             0               Open   ;
+ P_Col_0_Row_7_8    J_7_0               J_8_0               10              300             110             0               Open   ;
+ P_Col_0_Row_8_9    J_8_0               J_9_0               10              300             110             0               Open   ;
+ P_Col_1_Row_0_1    J_0_1               J_1_1               10              300             110             0               Open   ;
+ P_Col_1_Row_1_2    J_1_1               J_2_1               10              300             110             0               Open   ;
+ P_Col_1_Row_2_3    J_2_1               J_3_1               10              300             110             0               Open   ;
+ P_Col_1_Row_3_4    J_3_1               J_4_1               10              300             110             0               Open   ;
+ P_Col_1_Row_4_5    J_4_1               J_5_1               10              300             110             0               Open   ;
+ P_Col_1_Row_5_6    J_5_1               J_6_1               10              300             110             0               Open   ;
+ P_Col_1_Row_6_7    J_6_1               J_7_1               10              300             110             0               Open   ;
+ P_Col_1_Row_7_8    J_7_1               J_8_1               10              300             110             0               Open   ;
+ P_Col_1_Row_8_9    J_8_1               J_9_1               10              300             110             0               Open   ;
+ P_Col_2_Row_0_1    J_0_2               J_1_2               10              300             110             0               Open   ;
+ P_Col_2_Row_1_2    J_1_2               J_2_2               10              300             110             0               Open   ;
+ P_Col_2_Row_2_3    J_2_2               J_3_2               10              300             110             0               Open   ;
+ P_Col_2_Row_3_4    J_3_2               J_4_2               10              300             110             0               Open   ;
+ P_Col_2_Row_4_5    J_4_2               J_5_2               10              300             110             0               Open   ;
+ P_Col_2_Row_5_6    J_5_2               J_6_2               10              300             110             0               Open   ;
+ P_Col_2_Row_6_7    J_6_2               J_7_2               10              300             110             0               Open   ;
+ P_Col_2_Row_7_8    J_7_2               J_8_2               10              300             110             0               Open   ;
+ P_Col_2_Row_8_9    J_8_2               J_9_2               10              300             110             0               Open   ;
+ P_Col_3_Row_0_1    J_0_3               J_1_3               10              300             110             0               Open   ;
+ P_Col_3_Row_1_2    J_1_3               J_2_3               10              300             110             0               Open   ;
+ P_Col_3_Row_2_3    J_2_3               J_3_3               10              300             110             0               Open   ;
+ P_Col_3_Row_3_4    J_3_3               J_4_3               10              300             110             0               Open   ;
+ P_Col_3_Row_4_5    J_4_3               J_5_3               10              300             110             0               Open   ;
+ P_Col_3_Row_5_6    J_5_3               J_6_3               10              300             110             0               Open   ;
+ P_Col_3_Row_6_7    J_6_3               J_7_3               10              300             110             0               Open   ;
+ P_Col_3_Row_7_8    J_7_3               J_8_3               10              300             110             0               Open   ;
+ P_Col_3_Row_8_9    J_8_3               J_9_3               10              300             110             0               Open   ;
+ P_Col_4_Row_0_1    J_0_4               J_1_4               10              300             110             0               Open   ;
+ P_Col_4_Row_1_2    J_1_4               J_2_4               10              300             110             0               Open   ;
+ P_Col_4_Row_2_3    J_2_4               J_3_4               10              300             110             0               Open   ;
+ P_Col_4_Row_3_4    J_3_4               J_4_4               10              300             110             0               Open   ;
+ P_Col_4_Row_4_5    J_4_4               J_5_4               10              300             110             0               Open   ;
+ P_Col_4_Row_5_6    J_5_4               J_6_4               10              300             110             0               Open   ;
+ P_Col_4_Row_6_7    J_6_4               J_7_4               10              300             110             0               Open   ;
+ P_Col_4_Row_7_8    J_7_4               J_8_4               10              300             110             0               Open   ;
+ P_Col_4_Row_8_9    J_8_4               J_9_4               10              300             110             0               Open   ;
+ P_Col_5_Row_0_1    J_0_5               J_1_5               10              300             110             0               Open   ;
+ P_Col_5_Row_1_2    J_1_5               J_2_5               10              300             110             0               Open   ;
+ P_Col_5_Row_2_3    J_2_5               J_3_5               10              300             110             0               Open   ;
+ P_Col_5_Row_3_4    J_3_5               J_4_5               10              300             110             0               Open   ;
+ P_Col_5_Row_4_5    J_4_5               J_5_5               10              300             110             0               Open   ;
+ P_Col_5_Row_5_6    J_5_5               J_6_5               10              300             110             0               Open   ;
+ P_Col_5_Row_6_7    J_6_5               J_7_5               10              300             110             0               Open   ;
+ P_Col_5_Row_7_8    J_7_5               J_8_5               10              300             110             0               Open   ;
+ P_Col_5_Row_8_9    J_8_5               J_9_5               10              300             110             0               Open   ;
+ P_Col_6_Row_0_1    J_0_6               J_1_6               10              300             110             0               Open   ;
+ P_Col_6_Row_1_2    J_1_6               J_2_6               10              300             110             0               Open   ;
+ P_Col_6_Row_2_3    J_2_6               J_3_6               10              300             110             0               Open   ;
+ P_Col_6_Row_3_4    J_3_6               J_4_6               10              300             110             0               Open   ;
+ P_Col_6_Row_4_5    J_4_6               J_5_6               10              300             110             0               Open   ;
+ P_Col_6_Row_5_6    J_5_6               J_6_6               10              300             110             0               Open   ;
+ P_Col_6_Row_6_7    J_6_6               J_7_6               10              300             110             0               Open   ;
+ P_Col_6_Row_7_8    J_7_6               J_8_6               10              300             110             0               Open   ;
+ P_Col_6_Row_8_9    J_8_6               J_9_6               10              300             110             0               Open   ;
+ P_Col_7_Row_0_1    J_0_7               J_1_7               10              300             110             0               Open   ;
+ P_Col_7_Row_1_2    J_1_7               J_2_7               10              300             110             0               Open   ;
+ P_Col_7_Row_2_3    J_2_7               J_3_7               10              300             110             0               Open   ;
+ P_Col_7_Row_3_4    J_3_7               J_4_7               10              300             110             0               Open   ;
+ P_Col_7_Row_4_5    J_4_7               J_5_7               10              300             110             0               Open   ;
+ P_Col_7_Row_5_6    J_5_7               J_6_7               10              300             110             0               Open   ;
+ P_Col_7_Row_6_7    J_6_7               J_7_7               10              300             110             0               Open   ;
+ P_Col_7_Row_7_8    J_7_7               J_8_7               10              300             110             0               Open   ;
+ P_Col_7_Row_8_9    J_8_7               J_9_7               10              300             110             0               Open   ;
+ P_Col_8_Row_0_1    J_0_8               J_1_8               10              300             110             0               Open   ;
+ P_Col_8_Row_1_2    J_1_8               J_2_8               10              300             110             0               Open   ;
+ P_Col_8_Row_2_3    J_2_8               J_3_8               10              300             110             0               Open   ;
+ P_Col_8_Row_3_4    J_3_8               J_4_8               10              300             110             0               Open   ;
+ P_Col_8_Row_4_5    J_4_8               J_5_8               10              300             110             0               Open   ;
+ P_Col_8_Row_5_6    J_5_8               J_6_8               10              300             110             0               Open   ;
+ P_Col_8_Row_6_7    J_6_8               J_7_8               10              300             110             0               Open   ;
+ P_Col_8_Row_7_8    J_7_8               J_8_8               10              300             110             0               Open   ;
+ P_Col_8_Row_8_9    J_8_8               J_9_8               10              300             110             0               Open   ;
+ P_Col_9_Row_0_1    J_0_9               J_1_9               10              300             110             0               Open   ;
+ P_Col_9_Row_1_2    J_1_9               J_2_9               10              300             110             0               Open   ;
+ P_Col_9_Row_2_3    J_2_9               J_3_9               10              300             110             0               Open   ;
+ P_Col_9_Row_3_4    J_3_9               J_4_9               10              300             110             0               Open   ;
+ P_Col_9_Row_4_5    J_4_9               J_5_9               10              300             110             0               Open   ;
+ P_Col_9_Row_5_6    J_5_9               J_6_9               10              300             110             0               Open   ;
+ P_Col_9_Row_6_7    J_6_9               J_7_9               10              300             110             0               Open   ;
+ P_Col_9_Row_7_8    J_7_9               J_8_9               10              300             110             0               Open   ;
+ P_Col_9_Row_8_9    J_8_9               J_9_9               10              300             110             0               Open   ;
+ P00760             R00001              J_0_0               10              1000            110             0               Open   ;
+ P1                 J_9_9         R1                  10              1000            100             0               Open   ;
+
+[COORDINATES]
+;Node               X-Coord             Y-Coord
+ J_0_0              0                   0
+ J_0_1              10                  0
+ J_0_2              20                  0
+ J_0_3              30                  0
+ J_0_4              40                  0
+ J_0_5              50                  0
+ J_0_6              60                  0
+ J_0_7              70                  0
+ J_0_8              80                  0
+ J_0_9              90                  0
+ J_1_0              0                   10
+ J_1_1              10                  10
+ J_1_2              20                  10
+ J_1_3              30                  10
+ J_1_4              40                  10
+ J_1_5              50                  10
+ J_1_6              60                  10
+ J_1_7              70                  10
+ J_1_8              80                  10
+ J_1_9              90                  10
+ J_2_0              0                   20
+ J_2_1              10                  20
+ J_2_2              20                  20
+ J_2_3              30                  20
+ J_2_4              40                  20
+ J_2_5              50                  20
+ J_2_6              60                  20
+ J_2_7              70                  20
+ J_2_8              80                  20
+ J_2_9              90                  20
+ J_3_0              0                   30
+ J_3_1              10                  30
+ J_3_2              20                  30
+ J_3_3              30                  30
+ J_3_4              40                  30
+ J_3_5              50                  30
+ J_3_6              60                  30
+ J_3_7              70                  30
+ J_3_8              80                  30
+ J_3_9              90                  30
+ J_4_0              0                   40
+ J_4_1              10                  40
+ J_4_2              20                  40
+ J_4_3              30                  40
+ J_4_4              40                  40
+ J_4_5              50                  40
+ J_4_6              60                  40
+ J_4_7              70                  40
+ J_4_8              80                  40
+ J_4_9              90                  40
+ J_5_0              0                   50
+ J_5_1              10                  50
+ J_5_2              20                  50
+ J_5_3              30                  50
+ J_5_4              40                  50
+ J_5_5              50                  50
+ J_5_6              60                  50
+ J_5_7              70                  50
+ J_5_8              80                  50
+ J_5_9              90                  50
+ J_6_0              0                   60
+ J_6_1              10                  60
+ J_6_2              20                  60
+ J_6_3              30                  60
+ J_6_4              40                  60
+ J_6_5              50                  60
+ J_6_6              60                  60
+ J_6_7              70                  60
+ J_6_8              80                  60
+ J_6_9              90                  60
+ J_7_0              0                   70
+ J_7_1              10                  70
+ J_7_2              20                  70
+ J_7_3              30                  70
+ J_7_4              40                  70
+ J_7_5              50                  70
+ J_7_6              60                  70
+ J_7_7              70                  70
+ J_7_8              80                  70
+ J_7_9              90                  70
+ J_8_0              0                   80
+ J_8_1              10                  80
+ J_8_2              20                  80
+ J_8_3              30                  80
+ J_8_4              40                  80
+ J_8_5              50                  80
+ J_8_6              60                  80
+ J_8_7              70                  80
+ J_8_8              80                  80
+ J_8_9              90                  80
+ J_9_0              0                   90
+ J_9_1              10                  90
+ J_9_2              20                  90
+ J_9_3              30                  90
+ J_9_4              40                  90
+ J_9_5              50                  90
+ J_9_6              60                  90
+ J_9_7              70                  90
+ J_9_8              80                  90
+ J_9_9              90                  90
+ R00001             -10                 0
+ R1                 100                 90
+
+[OPTIONS]
+ Units              CMH
+ Headloss           H-W
+ Specific Gravity   1
+ Viscosity          1
+ Trials             40
+ Accuracy           0.001
+ CHECKFREQ          2
+ MAXCHECK           10
+ DAMPLIMIT          0
+ Unbalanced         Continue 10
+ Pattern            1
+ Demand Multiplier  1
+ Emitter Exponent   0.5
+ Quality            NONE
+ Diffusivity        1
+ Tolerance          0.01
+
+
+[TIMES]
+ Duration                  0:10:00
+ Hydraulic Timestep        0:01:00
+ Quality Timestep          0:01:00
+ Rule Timestep             0:01:00
+ Pattern Timestep          0:01:00
+ Pattern Start             0:00:00
+ Report Timestep           0:01:00
+ Report Start              0:00:00
+ Start ClockTime           0:00:00
+ Statistic                 None
+
+
+[END]

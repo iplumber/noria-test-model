@@ -1,0 +1,9 @@
+case,engine,supply_Lps,valve_Lps,tail_Lps,up_m,down_m,drop_m,max_balance_error_Lps,max_pressure_or_drop_error_m,result
+PRV-control,ep22,15.0,15.0,15.0,59.439742,30.0,29.439742,0.0,0.0,PASS
+PRV-control,ep30,15.0,15.0,15.0,59.439742,30.0,29.439742,0.0,0.0,PASS
+PRV-demand,ep22,15.0,15.0,10.0,59.439742,30.0,29.439742,0.0,0.0,PASS
+PRV-demand,ep30,10.0,10.0,10.0,59.735596,30.0,29.735596,5.0,0.0,FAIL
+TCV-control,ep22,15.0,15.0,15.0,59.439742,59.421162,0.01858,0.0,1.1e-05,PASS
+TCV-control,ep30,15.0,15.0,15.0,59.439742,59.421162,0.01858,0.0,1.1e-05,PASS
+TCV-small,ep22,15.0,15.0,15.0,59.439742,59.434168,0.005574,0.0,3e-06,PASS
+TCV-small,ep30,15.0,15.0,15.0,59.439742,59.421162,0.01858,0.0,0.013003,FAIL

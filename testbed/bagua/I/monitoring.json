@@ -1,0 +1,13 @@
+{
+  "start": "2026-12-14T00:00:00+08:00",
+  "period_s": {"balance": 900, "check": 900, "holdout": 3600},
+  "pressure": {
+    "check": ["OUT", "SW", "DN_N", "DN_S", "J7432437673", "J7433588793", "J1939924901", "J2032541091"],
+    "holdout": ["J7771908322", "J2032644252"]
+  },
+  "flow": {
+    "check": ["TRUNK", "BAL", "P041"],
+    "holdout": ["P071"]
+  },
+  "meter_pipe_for_valve": {"PRV_N": "P074B", "PRV_S": "P106B"}
+}

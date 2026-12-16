@@ -1,0 +1,7 @@
+mode,daily_m3,object,field,exercise,reference,sensor,peak_time,max_abs_error_m
+F1,6000,P058,effective_mm,100,92,J1939924967,09:45,0.120798
+F1,6000,P058,hw_c,130,100,J1939924967,09:45,0.120798
+F2,6000,HT,diameter_m,7.5,6,FLOOR,07:00,0.139763
+F1,15000,P058,effective_mm,100,92,J1939924967,09:15,0.453253
+F1,15000,P058,hw_c,130,100,J1939924967,09:15,0.453253
+F2,15000,HT,diameter_m,7.5,6,FLOOR,07:00,0.598927

@@ -2,10 +2,13 @@
 
 EPANET 算例与 Noria（`epanet3-macos-ios`）工程文件，与主代码仓库分离管理。
 
+[斗水车给排水管网模型测试工程](testbed/README.md) · [八卦城 24 小时供水算例](testbed/bagua/README.md)
+
 ## 目录结构
 
 ```
 testModel/
+├── testbed/      # 虚拟城市：供排水共用资料、模型与复算工具
 ├── inp/          # .inp 输入（EPANET 2.2 / 3 文本格式）
 │   ├── Epanet 管网/           # EPANET 官方示范（net1–net4、any1）
 │   ├── 可计算 算例管网 inp/   # 可跑水力的大中型算例
