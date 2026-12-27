@@ -1,0 +1,109 @@
+import Foundation
+import EPANET3Bridge
+@testable import EPANET3AppUI
+@main @MainActor struct Audit {
+ static let w = URL(fileURLWithPath:FileManager.default.currentDirectoryPath)
+ static func failure(_ msg:String) -> NSError { NSError(domain:"Audit",code:1,userInfo:[NSLocalizedDescriptionKey:msg]) }
+ static func load(_ f:URL) async throws -> AppState {
+  let a=AppState()
+  a.loadENP(path:f.path)
+  for _ in 0..<2500 {
+   if a.project != nil && !a.isLoading {return a}
+   if !a.isLoading && a.errorMessage != nil {break}
+   try await Task.sleep(nanoseconds:20_000_000)
+  }
+  throw failure("LOAD: "+(a.errorMessage ?? "timeout"))
+ }
+ static func main() async {
+  do { try await run() } catch {print("FAIL",error.localizedDescription);exit(1)}
+ }
+ static func run() async throws {
+  let args=CommandLine.arguments
+  let folder=w.appendingPathComponent(args[1])
+  try FileManager.default.createDirectory(at:folder,withIntermediateDirectories:true)
+  let enp=folder.appendingPathComponent("network.enp")
+  let grade=args[2], raw=w.appendingPathComponent(grade.contains("high") ? "high":"low")
+  let path=w.appendingPathComponent("data/"+grade)
+  let kinds=["junction":("节点","点"),"reservoir":("水库","点"),"tank":("水塔","点"),"pipe":("管段","线"),"pump":("水泵","线"),"pointvalve":("阀门","点"),"valve":("阀门","线"),"pointpump":("水泵","点")]
+  let stages=Set(args.dropFirst(3))
+  if !stages.contains("resume") {
+   try FileManager.default.copyItem(at:w.appendingPathComponent("blank.enp"),to:enp)
+   let a=try await load(enp)
+   let files=try kinds.keys.sorted().compactMap { stem -> NetworkSHPBatchFile? in
+    let u=path.appendingPathComponent(stem+".shp")
+    guard FileManager.default.fileExists(atPath:u.path),let (kind,layer)=kinds[stem] else{return nil}
+    let src=try NetworkImportSHP.loadRaw(fromSHPURL:u)
+    var used=Set<String>(), mapping=[String:String]()
+    for f in NetworkSHPImportRules.fields(for:kind,layer:layer) {
+     let c=NetworkSHPImportRules.suggestColumn(columns:src.columns,field:f,used:used,project:[],machine:[],sources:src.sourceColumns) ?? "无"
+     mapping[f]=c; used.insert(c)
+    }
+    print(stem,mapping)
+    return NetworkSHPBatchFile(id:u.path,url:u,kind:kind,intent:.write,fileEPSG:32644,elevationFeet:false,diameterSource:kind=="水塔" ? "米":"毫米",assignments:mapping,extraColumns:src.columns.filter{!used.contains($0)},layer:layer,lineValvePolicy:stages.contains("prefer") ? "优先点阀":LineDeviceSHPImport.keepLinePolicy)
+   }
+   for _ in 0..<(stages.contains("twice") ? 2:1) {
+    let r=try a.commitNetworkSHPBatch(files:files,mode:.overwrite,pointTolerance:0.1,endTolerance:0.1).get()
+    print("SHP",r,"nodes",try a.project!.nodeCount(),"links",try a.project!.linkCount(),"bends",a._testCollectEpanet22Vertices().count)
+    print("DIRECTION",a.pointValveDevices.map{($0.id,$0.directionState.rawValue)})
+   }
+   print("before",a.unresolvedRuntimeReferenceMessage() ?? "ok")
+   try a._testWriteProjectToENP(enp.path)
+   a.enpDatabase?.close()
+   try FileManager.default.copyItem(at:enp,to:folder.appendingPathComponent("gis.enp"))
+  }
+  var a=try await load(enp)
+  print("after",a.unresolvedRuntimeReferenceMessage() ?? "ok")
+  if stages.contains("shp") {return}
+  if !stages.contains("ready") {
+   for _ in 0..<(stages.contains("repeat") ? 2:1) {
+    a.beginRuntimeParameterPreview(path:path.appendingPathComponent("runtime.inc").path)
+    a.selectRuntimeParameterItems(mode:.allValid);a.selectRuntimeParameterItems(mode:.overwriteConflicts)
+    let r=a.confirmRuntimeParameterImport()
+    print("RUNTIME",r,"remaining",a.unresolvedRuntimeReferenceMessage() ?? "ok")
+    if r.failed != 0 {throw failure("runtime refused")}
+   }
+  }
+  if !stages.contains("dry") {
+   for n in ["pressure","dma"] {
+    let r=a.commitDistrictImport(fileURL:w.appendingPathComponent(n+".csv"),sourceCRS:.customEPSG,customEPSG:"32644",projectForImport:ProjectCRSDocument(epsg:32644),merge:.upsertById)
+    print("ZONE",String(describing:r))
+   }
+   try a.importRevenueCSVOverwrite(url:raw.appendingPathComponent("revenue.csv"))
+   print("BILL",a.archivedWaterMeterCount,a.confirmRevenueDemandAllocation(),a.errorMessage ?? "")
+   func device(_ name:String,_ kind:ScadaDeviceKind)throws -> (url:URL,headers:[String],selection:ScadaDeviceColumnSelection) {
+    let u=raw.appendingPathComponent(name+"-devices.csv")
+    let h=try ScadaCSVImporter.deviceCSVHeaders(url:u)
+    return (u,h,ScadaCSVImporter.suggestedDeviceColumnSelection(headers:h,kind:kind))
+   }
+   let r=a.commitScadaImport(pressure:try device("pressure",.pressure),flow:try device("flow",.flow))
+   print("SCADA",String(describing:r),a.errorMessage ?? "")
+   for (s,k) in [("pressure",ScadaDeviceKind.pressure),("flow",.flow)] {
+    a.commitScadaMonitoringTimeSeriesImport(fileURL:raw.appendingPathComponent(s+"-series.csv"),kind:k,mapping:.init(typeColumn:0,idColumn:1,timeColumn:2,valueColumn:3))
+    print("OBS",s,a.errorMessage ?? "ok")
+   }
+  }
+  for stage in ["first","again"] {
+   print("CHECK",stage,a.archivedWaterMeterCount,a.scadaPressureDevices.count,a.scadaFlowDevices.count,a._testCollectEpanet22Vertices().count)
+   a.errorMessage=nil
+   a.runCalculation()
+   for _ in 0..<2000 {if !a.isRunning {break};try await Task.sleep(nanoseconds:30_000_000)}
+   print("CALC",String(describing:a.runResult).prefix(130),a.errorMessage ?? "")
+   try a.project!.configureNoriaInpExport(version:"1.0",sectionFractionDigits:[:],defaultFractionDigits:12)
+   let u=folder.appendingPathComponent(stage+".inp")
+   if a.pointValveDevices.isEmpty {try a.project!.save(path:u.path,blankAsNA:false)} else {try a.saveExpandedPointValveInp(to:u.path)}
+   let ctx=a.makeEpanet22ExportContext(project:a.project!)
+   let x=Epanet22InpExport.export(inp:try String(contentsOf:u),context:ctx)
+   try x.text.write(to:folder.appendingPathComponent(stage+"22.inp"),atomically:true,encoding:.utf8)
+   try a._testWriteProjectToENP(enp.path)
+   a.enpDatabase?.close()
+   if stage=="first" {
+    for ext in ["enp","enp-ts"] {
+     let file=folder.appendingPathComponent("network."+ext)
+     if FileManager.default.fileExists(atPath:file.path){try FileManager.default.copyItem(at:file,to:folder.appendingPathComponent("first."+ext))}
+    }
+    a=try await load(enp)
+   }
+  }
+  print("END")
+ }
+}

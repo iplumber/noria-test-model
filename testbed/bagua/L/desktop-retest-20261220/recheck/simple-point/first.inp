@@ -1,0 +1,132 @@
+[TITLE]
+
+       Noria 新建
+    exported by noria (1.0)
+  exported by noria (1.0)
+
+[JUNCTIONS]
+;ID              	Elev        	Demand      	Pattern         
+J               	 1200 	 5 	                	;
+V-A             	 1200 	 0 	                	;
+V-B             	 1200 	 0 	                	;
+
+[RESERVOIRS]
+;ID              	Head        	Pattern         
+R               	        1230	                	;
+
+[TANKS]
+;ID              	Elevation   	InitLevel   	MinLevel    	MaxLevel    	Diameter    	MinVol      	VolCurve        	Overflow
+
+[PIPES]
+;ID              	Node1           	Node2           	Length      	Diameter    	Roughness   	MinorLoss   	Status
+A               	R               	V-A             	          10	         150	         120	           0	Open	;
+B               	V-B             	J               	          10	         150	         120	           0	Open	;
+
+[PUMPS]
+;ID              	Node1           	Node2           	Parameters
+
+[VALVES]
+;ID              	Node1           	Node2           	Diameter    	Type	Setting     	MinorLoss   
+V               	V-A             	V-B             	         150	TCV                1	      0.1500	;
+
+[TAGS]
+
+[DEMANDS]
+;Junction        	Demand      	Pattern         	Category
+
+[STATUS]
+;ID              	Status/Setting
+
+[PATTERNS]
+;ID              	Multipliers
+
+[CURVES]
+;ID              	X-Value     	Y-Value
+
+[CONTROLS]
+
+[RULES]
+
+[ENERGY]
+GLOBAL EFFICIENCY         75
+GLOBAL PRICE              0
+DEMAND CHARGE             0
+
+[EMITTERS]
+;Junction        	Coefficient
+
+[QUALITY]
+;Node            	InitQual
+
+[SOURCES]
+;Node            	Type        	Quality     	Pattern
+
+[REACTIONS]
+ORDER BULK                1
+ORDER WALL                1
+ORDER TANK                1
+GLOBAL BULK               -0.5
+GLOBAL WALL               -1
+LIMITING POTENTIAL        0
+ROUGHNESS CORRELATION     0
+BULK      A                -1000000000
+WALL      A                -1000000000
+BULK      B                -1000000000
+WALL      B                -1000000000
+
+[TIMES]
+Duration                  0:00:00
+Hydraulic Timestep        1:00:00
+Quality Timestep          0:05:00
+Rule Timestep             0:05:00
+Pattern Timestep          2:00:00
+Pattern Start             0:00:00
+Report Timestep           1:00:00
+Report Start              0:00:00
+Start ClockTime           0:00:00
+Statistic                 None
+
+[REPORT]
+SUMMARY                   YES
+STATUS                    YES
+
+[OPTIONS]
+Units              LPS
+Headloss           H-W
+Specific Gravity   1
+Viscosity          1
+Trials             40
+Accuracy           0.001
+CHECKFREQ          2
+MAXCHECK           10
+DAMPLIMIT          0
+Unbalanced         Continue 10
+Demand Multiplier  1
+Emitter Exponent   0.5
+Quality            NONE
+Diffusivity        1
+Tolerance          0.01
+Demand Model       DDA
+Minimum Pressure   0
+Required Pressure  0
+Pressure Exponent  0.5
+
+[MIXING]
+;Tank            	Model
+
+[COORDINATES]
+;Node            	X-Coord           	Y-Coord
+J               	            568022	           4784000
+R               	            568000	           4784000
+V-A             	            568011	           4784000
+V-B             	            568011	           4784000
+
+[VERTICES]
+;Link            	X-Coord           	Y-Coord
+
+[LABELS]
+;X-Coord             Y-Coord             Label & Anchor Node
+
+[BACKDROP]
+
+[END]

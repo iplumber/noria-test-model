@@ -1,0 +1,22 @@
+network.enp 24159 meters matched, 91 nodes assigned OTHER m3 900
+PASS meter and node fields only; rerun hydraulics separately
+N max delta (7.468458429826796e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+N max delta (7.559852440408577e-05, 30600, 'S1939924944_7771908223_1')
+L max delta (0.00039150298901002856, 59400, 'BAL')
+L-high-15000 2.2 N 97 states, max error 9.772639140237516e-05
+L-high-15000 2.2 L 97 states, max error 0.0004043705070000403
+L-high-15000 3.0 N 97 states, max error 1.3130000059646818e-05
+L-high-15000 3.0 L 97 states, max error 0.0001330514143500494
+PASS export hydraulics
+network.enp 24159 meters matched, 91 nodes assigned OTHER m3 210
+PASS meter and node fields only; rerun hydraulics separately
+N max delta (5.039702039510985e-05, 73800, 'J7771908228')
+L max delta (0.0004477171470398389, 46800, 'BAL')
+N max delta (4.516612530380826e-05, 30600, 'J7771908228')
+L max delta (0.00036337329700009136, 46800, 'BAL')
+L-low-6000 2.2 N 97 states, max error 4.5906468500334086e-05
+L-low-6000 2.2 L 97 states, max error 0.0003769902627030475
+L-low-6000 3.0 N 97 states, max error 1.644000019052072e-05
+L-low-6000 3.0 L 97 states, max error 0.00021110673804969338
+PASS export hydraulics

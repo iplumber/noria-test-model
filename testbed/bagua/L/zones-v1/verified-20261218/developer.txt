@@ -1,0 +1,35 @@
+L-low-6000 91/91 match reading-derived reference
+L-high-15000 91/91 match reading-derived reference
+nodes changed spatial assignments 0
+meters changed spatial assignments 0
+max vertex offset m 0
+Bagua-zones-high.enp 7 rings loaded; IDs, levels and parents match; membership rows 0
+24159 meters; net L 13200000 excluded master L 5199336
+geometry control only, no offline observations
+INP byte-identical to pre-import export, 97 desktop states
+N max delta (7.468459399717631e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+N max delta (7.468458429826796e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+2.2 N desktop vs export (max, s, ID) (7.530706970015899e-05, 72000, 'J7771908228') vs reference 0.0
+2.2 L desktop vs export (max, s, ID) (0.00031475527628388456, 47700, 'P110') vs reference 0.0
+3.0 N desktop vs export (max, s, ID) (2.5144350956907147e-06, 74700, 'J1939924913') vs reference 2.627706400915031e-06
+3.0 L desktop vs export (max, s, ID) (1.2538396859440581e-05, 74700, 'BV120') vs reference 1.104684489017238e-05
+nodes changed spatial assignments 0
+meters changed spatial assignments 0
+max vertex offset m 0
+Bagua-L-high-v1.enp 7 rings loaded; IDs, levels and parents match; membership rows 0
+24159 meters; net L 13200000 excluded master L 5199336
+flow 2136 observations and timestamps match
+pressure 816 observations and timestamps match
+INP byte-identical to pre-import export, 97 desktop states
+N max delta (7.468459399717631e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+N max delta (7.468458429826796e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+2.2 N desktop vs export (max, s, ID) (7.530706970015899e-05, 72000, 'J7771908228') vs reference 0.0
+2.2 L desktop vs export (max, s, ID) (0.00031475527628388456, 47700, 'P110') vs reference 0.0
+3.0 N desktop vs export (max, s, ID) (2.5144350956907147e-06, 74700, 'J1939924913') vs reference 2.627706400915031e-06
+3.0 L desktop vs export (max, s, ID) (1.2538396859440581e-05, 74700, 'BV120') vs reference 1.104684489017238e-05
+PASS revenue, monitoring (full fixture), INP and desktop structure
+PASS

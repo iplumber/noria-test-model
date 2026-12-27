@@ -1,0 +1,3 @@
+[PATTERNS]
+TEST 1 2
+TEST 3 4

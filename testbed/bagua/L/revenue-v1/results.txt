@@ -1,0 +1,24 @@
+sample: 147 meters, 146 billed, 39039 L including zero-volume accounts
+blocked duplicate missing/duplicate 用水编号: A00002
+blocked missing master parent: A00002
+blocked unbalanced master/submeter mismatch
+blocked no node node/profile: A00002
+blocked negative invalid volume
+blocked mixed period billing period: A00002
+blocked wrong profile node/profile: A00002
+blocked unknown role role: A00002
+blocked self parent parent: A00002
+equipment-saved.enp 24159 meters matched, 91 nodes zero before allocation OTHER m3 900
+L-high-15000 litres {'DIRECT': 8000664, 'MASTER': 5199336, 'SUB': 5199336} net 13200000 repeat identical
+N max delta (7.468458429826796e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+N max delta (7.468458429826796e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+L-high-15000 91/91 billing = reading replay, 2952 observations per engine, I2 comparison [97, 15036.961746150637, 7.468458429826796e-05, 0.000314772275049946, 'identical', 'identical']
+L-low-6000 litres {'DIRECT': 2700378, 'MASTER': 2879622, 'SUB': 2879622} net 5580000 repeat identical
+N max delta (5.039702039510985e-05, 73800, 'J7771908228')
+L max delta (0.0004477171470398389, 46800, 'BAL')
+N max delta (5.039702039510985e-05, 73800, 'J7771908228')
+L max delta (0.0004477171470398389, 46800, 'BAL')
+L-low-6000 91/91 billing = reading replay, 2952 observations per engine, I2 comparison [97, 6012.298448982968, 5.039702039510985e-05, 0.0004477171470398389, 'identical', 'identical']
+PASS

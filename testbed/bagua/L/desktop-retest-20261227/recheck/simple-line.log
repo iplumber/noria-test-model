@@ -1,0 +1,16 @@
+junction ["编号": "ID", "用水模式": "PATTERN", "漏点系数": "EMITTER", "基本需水量": "DEMAND", "高程": "ELEV"]
+pipe ["下游节点": "NODE2", "粗糙系数": "ROUGH", "上游节点": "NODE1", "编号": "ID", "局部水头损失": "LOSS", "管径": "DIAM", "管长": "LENGTH", "初始状态": "STATUS"]
+reservoir ["编号": "ID", "水库水位": "HEAD"]
+valve ["口径": "DIAM", "下游节点": "NODE2", "阀门设定": "SETTING", "阀门种类": "TYPE", "局部水头损失": "LOSS", "上游节点": "NODE1", "初始状态": "无", "编号": "ID"]
+SHP NetworkSHPBatchOutcome(addedPoints: 4, updatedPoints: 0, addedJunctions: 3, addedReservoirs: 1, addedTanks: 0, updatedJunctions: 0, updatedReservoirs: 0, updatedTanks: 0, skippedJunctions: 0, skippedReservoirs: 0, skippedTanks: 0, addedPipes: 2, updatedPipes: 0, skippedPipes: 0, createdEnds: 0, farEnds: 0, farBeyond: 0, missingNodes: 0, sameNodeEnds: 0, shortPipes: 0, typeMismatches: 0, overlongIdentifiers: 0, unparsedDiameters: 0, coordinateMismatches: 0, skippedPoints: 0, skippedNoCoordinate: 0, skippedNoIdentifier: 0, skippedByMode: 0, duplicateIdentifiers: 0, duplicatePoints: 0, duplicatePipes: 0, addedValves: 1, updatedValves: 0, addedPumps: 0, updatedPumps: 0, skippedByChoice: 0, missingValveKind: 0, undeterminedCalculation: 0, pumpMissingDrive: 0, directionUnconfirmed: 0, pendingReview: 0, deviceConflicts: 0, stationPumps: 0, unparsedDeviceNumbers: 0, addedLineValves: 1, updatedLineValves: 0, addedLinePumps: 0, updatedLinePumps: 0, skippedLineLinks: 0, convertedPointValves: 0, keptLineValves: 1, issues: [], warnings: []) nodes 4 links 3 bends 0
+DIRECTION []
+before ok
+after ok
+PREVIEW STATUS V different true true
+CTRL after 
+RUNTIME ApplyReport(added: 0, updated: 1, same: 2, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+CHECK first 0 0 0 0
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.0004279613494873047, prepDiskWriteSecond 
+CHECK again 0 0 0 0
+CALC nil 
+END

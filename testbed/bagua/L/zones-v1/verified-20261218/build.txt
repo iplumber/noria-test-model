@@ -1,0 +1,7 @@
+271ab6fcc25320e91810c13f8334782eb113bb6cd80200a9bd3f2fa33517de7f  /private/tmp/BaguaDist.bTIP9b/derived/Build/Products/Debug/斗水车.app/Contents/MacOS/斗水车
+7c0c50688991f97df5e51e39f9726393365c724b9f2828b4ccb55c32a9042b37  /private/tmp/BaguaDist.bTIP9b/derived/Build/Products/Debug/斗水车.app/Contents/MacOS/斗水车.debug.dylib
+cf694ca98531913f05617dca3c3b26081ba63c374a8578dd346a8f6db56341cd  /private/tmp/BaguaDist.bTIP9b/src/EPANET3App/EPANET3App/AppState.swift
+4c3f6ba03bd3c2fdb11d6af4d2a50eb91af6bf66e2fc3f85dd04b45eb7eab072  /private/tmp/BaguaDist.bTIP9b/src/EPANET3App/EPANET3App/ENPDistrictRecord.swift
+64a3433cc6a19d1360c9c55eda0cb539a3df5b2158461a94a7cb4c4f6cab2201  /private/tmp/BaguaDist.bTIP9b/src/EPANET3App/EPANET3App/DistrictImportCSVWKT.swift
+bb9e378aeb2b87dc284302458c49d9399052173d10b5b8801d805353fd1622a0  ../../../../../epanet3-macos-ios/EPANET3App/build/epanet22-official-reference/arm64/libepanet22-official.a
+aa5d0cf1959f385ae8f008ff75942bf75626d84b29812a97ede9a12420daaeed  ../../../../../epanet3-macos-ios/EPANET3App/.build/debug/libEPANET3.a

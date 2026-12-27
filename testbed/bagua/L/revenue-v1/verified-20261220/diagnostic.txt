@@ -1,0 +1,20 @@
+DIAGNOSTIC ONLY L-high-15000 restored TANKS PUMPS VALVES
+N max delta (7.468458429826796e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+N max delta (7.468459399717631e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+L-high-15000 2.2 N 97 states, max error 0.0
+L-high-15000 2.2 L 97 states, max error 0.0
+L-high-15000 3.0 N 97 states, max error 2.627706400915031e-06
+L-high-15000 3.0 L 97 states, max error 1.104684489017238e-05
+PASS export hydraulics
+DIAGNOSTIC ONLY L-low-6000 restored TANKS PUMPS VALVES
+N max delta (5.039702039510985e-05, 73800, 'J7771908228')
+L max delta (0.0004477171470398389, 46800, 'BAL')
+N max delta (5.039702039510985e-05, 73800, 'J7771908228')
+L max delta (0.0004477171470398389, 46800, 'BAL')
+L-low-6000 2.2 N 97 states, max error 0.0
+L-low-6000 2.2 L 97 states, max error 0.0
+L-low-6000 3.0 N 97 states, max error 0.0
+L-low-6000 3.0 L 97 states, max error 0.0
+PASS export hydraulics

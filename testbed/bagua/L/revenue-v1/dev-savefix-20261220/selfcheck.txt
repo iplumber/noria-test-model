@@ -1,0 +1,21 @@
+RevenueDemandAllocationTests: 10 passed, artifact writer passed when NORIA_L_REV_OUT was set
+P2aSliceDirtyTests: 5 passed
+P2cFastPathTests: 7 passed
+P2c2PumpsValvesUpsertTests / P2c2JunctionsUpsertTests / P2c2PipesUpsertTests: passed
+
+verify.py --enp
+L-high-15000/network.enp PASS
+L-high-15000-cancel/network.enp PASS
+L-low-6000/network.enp PASS
+L-low-6000-cancel/network.enp PASS
+
+verify.py --export
+L-high-15000 from-before: 2.2 N/L 0 / 0; 3.0 N 2.627706400915031e-06 m, L 1.104684489017238e-05 L/s
+L-high-15000 cancel-copy: same
+L-low-6000 from-before: 2.2 N/L 0 / 0; 3.0 N/L 0 / 0
+L-low-6000 cancel-copy: same
+
+saved time series vs 3.0 reference
+L-high-15000 saved N 1.9071020744831912e-06 m, L 7.273683451103352e-06 L/s
+L-low-6000 saved N 1.907154903335595e-06 m, L 3.7872489428991685e-06 L/s
+cancel copies matched the same saved maxima

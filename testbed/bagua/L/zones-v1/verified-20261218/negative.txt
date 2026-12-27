@@ -1,0 +1,58 @@
+L-low-6000 91/91 match reading-derived reference
+L-high-15000 91/91 match reading-derived reference
+vertex high 5 [568161.36, 4783758.57] [568161, 4783760.0] offset m 1.474619
+vertex high 15 [568905.8, 4785498.2] [568906, 4785500.0] offset m 1.811077
+vertex high 31 [566920.0, 4784205.0] [566920, 4784200.0] offset m 5.0
+vertex low 2 [568161.36, 4783758.57] [568161, 4783760.0] offset m 1.474619
+vertex low 11 [568905.8, 4785498.2] [568906, 4785500.0] offset m 1.811077
+vertex H2 5 [568161.36, 4783758.57] [568161, 4783760.0] offset m 1.474619
+vertex H2 20 [566920.0, 4784205.0] [566920, 4784200.0] offset m 5.0
+vertex H3 11 [568905.8, 4785498.2] [568906, 4785500.0] offset m 1.811077
+vertex L1 9 [568905.8, 4785498.2] [568906, 4785500.0] offset m 1.811077
+vertex L2 2 [568161.36, 4783758.57] [568161, 4783760.0] offset m 1.474619
+nodes changed spatial assignments 0
+changed A13646 568928.8 4785510.72 ('H3', 'high') ('L1', 'low')
+changed A13680 568897.85 4785495.75 ('H3', 'high') ('L1', 'low')
+changed A13683 568943.13 4785519.01 ('H3', 'high') ('L1', 'low')
+changed A13744 568943.62 4785519.4 ('H3', 'high') ('L1', 'low')
+changed A16203 568152.21 4783779.31 ('L2', 'low') ('H2', 'high')
+changed A16211 568160.84 4783754.57 ('H2', 'high') ('L2', 'low')
+meters changed spatial assignments 6
+max vertex offset m 5.0
+Bagua-zones-high.enp 7 rings loaded; IDs, levels and parents match; membership rows 0
+24159 meters; net L 13200000 excluded master L 5199336
+geometry control only, no offline observations
+INP byte-identical to pre-import export, 97 desktop states
+vertex high 5 [568161.36, 4783758.57] [568161, 4783760.0] offset m 1.474619
+vertex high 15 [568905.8, 4785498.2] [568906, 4785500.0] offset m 1.811077
+vertex high 31 [566920.0, 4784205.0] [566920, 4784200.0] offset m 5.0
+vertex low 2 [568161.36, 4783758.57] [568161, 4783760.0] offset m 1.474619
+vertex low 11 [568905.8, 4785498.2] [568906, 4785500.0] offset m 1.811077
+vertex H2 5 [568161.36, 4783758.57] [568161, 4783760.0] offset m 1.474619
+vertex H2 20 [566920.0, 4784205.0] [566920, 4784200.0] offset m 5.0
+vertex H3 11 [568905.8, 4785498.2] [568906, 4785500.0] offset m 1.811077
+vertex L1 9 [568905.8, 4785498.2] [568906, 4785500.0] offset m 1.811077
+vertex L2 2 [568161.36, 4783758.57] [568161, 4783760.0] offset m 1.474619
+nodes changed spatial assignments 0
+changed A13646 568928.8 4785510.72 ('H3', 'high') ('L1', 'low')
+changed A13680 568897.85 4785495.75 ('H3', 'high') ('L1', 'low')
+changed A13683 568943.13 4785519.01 ('H3', 'high') ('L1', 'low')
+changed A13744 568943.62 4785519.4 ('H3', 'high') ('L1', 'low')
+changed A16203 568152.21 4783779.31 ('L2', 'low') ('H2', 'high')
+changed A16211 568160.84 4783754.57 ('H2', 'high') ('L2', 'low')
+meters changed spatial assignments 6
+max vertex offset m 5.0
+Bagua-L-high-v1.enp 7 rings loaded; IDs, levels and parents match; membership rows 0
+24159 meters; net L 13200000 excluded master L 5199336
+flow 2136 observations and timestamps match
+pressure 816 observations and timestamps match
+INP byte-identical to pre-import export, 97 desktop states
+PASS revenue, monitoring (full fixture), INP and desktop structure
+Traceback (most recent call last):
+  File "/Users/iamxp/xcode-cursor/testModel/testbed/bagua/L/zones-v1/verify.py", line 207, in <module>
+    verify_desktop()
+  File "/Users/iamxp/xcode-cursor/testModel/testbed/bagua/L/zones-v1/verify.py", line 180, in verify_desktop
+    check(not failures, ("FAIL L-DIST01 coordinate preservation", failures))
+  File "/Users/iamxp/xcode-cursor/testModel/testbed/bagua/L/zones-v1/verify.py", line 24, in check
+    raise ValueError(context)
+ValueError: ('FAIL L-DIST01 coordinate preservation', ['Bagua-zones-high', 'Bagua-L-high-v1'])

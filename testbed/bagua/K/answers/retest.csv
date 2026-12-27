@@ -1,0 +1,12 @@
+case,defects,no_source_nodes,swift_far_ends,repair
+D01,1,,0,PASS
+D02,1,,0,PASS
+D03,1,,0,PASS
+D04,1,not_evaluated,0,PASS
+D05,1,J2032541091,0,PASS
+D06,1,,1,PASS
+D07,1,J2032644252,0,PASS
+D08,1,not_evaluated,0,PASS
+D09,1,not_evaluated,288,PASS
+D10,1,,0,PASS
+D11,6,J2032541091,1,PASS

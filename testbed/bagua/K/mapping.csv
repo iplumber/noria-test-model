@@ -1,0 +1,15 @@
+layer,target,column
+junction,编号,ID
+junction,高程,ELEV
+junction,基本需水量,DEMAND
+reservoir,编号,ID
+reservoir,水库水位,HEAD
+tank,编号,ID
+tank,底高程,BOTTOM
+tank,直径,DIAM
+pipe,编号,ID
+pipe,上游节点,NODE1
+pipe,下游节点,NODE2
+pipe,管径,DIAM
+pipe,粗糙系数,ROUGH
+pipe,管长,LENGTH

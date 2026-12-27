@@ -1,0 +1,3 @@
+b=/Users/iamxp/xcode-cursor/epanet3-macos-ios/EPANET3App/.build/debug
+export DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer
+xcrun xctest -XCTest EPANET3AppUITests.LineDeviceSHPImportTests,EPANET3AppUITests.RuntimeParameterImportTests,EPANET3AppUITests.SHPImportReleaseTests,EPANET3AppUITests.NetworkSHPImportRulesTests,EPANET3AppUITests.PointDeviceSHPImportTests,EPANET3AppUITests.Epanet22InpExportTests,EPANET3AppUITests.HydraulicControlTests,EPANET3AppUITests.CurveTransactionTests,EPANET3AppUITests.P2cFastPathTests,EPANET3AppUITests.PointNetworkDeviceTests "$b"/EPANET3AppUITests.xctest

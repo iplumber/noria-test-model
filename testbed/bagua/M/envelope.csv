@@ -1,0 +1,83 @@
+case,object,candidate,quantity,unit,min,max,criterion,outside_steps
+low-6000,PRV_N,Yx741X-10,outlet,MPa,0.286746,0.345586,0.1..0.8,0
+low-6000,PRV_N,Yx741X-10,pressure_difference,MPa,0.19598,0.27009,>=0.05,0
+low-6000,PRV_S,Yx741X-10,outlet,MPa,0.301849,0.360689,0.1..0.8,0
+low-6000,PRV_S,Yx741X-10,pressure_difference,MPa,0.198964,0.270399,>=0.05,0
+low-6000,P_OUT,MPM6861SY,pressure,MPa,0.33561,0.339901,assumed 0..1,0
+low-6000,P_SW,MPM6861SY,pressure,MPa,0.430003,0.434212,assumed 0..1,0
+low-6000,P_DN_N,MPM6861SY,pressure,MPa,0.286746,0.345586,assumed 0..1,0
+low-6000,P_DN_S,MPM6861SY,pressure,MPa,0.301849,0.360689,assumed 0..1,0
+low-6000,P_J7432437673,MPM6861SY,pressure,MPa,0.243498,0.249576,assumed 0..1,0
+low-6000,P_J7433588793,MPM6861SY,pressure,MPa,0.407632,0.466344,assumed 0..1,0
+low-6000,P_J1939924901,MPM6861SY,pressure,MPa,0.498304,0.510732,assumed 0..1,0
+low-6000,P_J2032541091,MPM6861SY,pressure,MPa,0.522278,0.535374,assumed 0..1,0
+low-6000,P_J7771908322,MPM6861SY,pressure,MPa,0.340751,0.402583,assumed 0..1,0
+low-6000,P_J2032644252,MPM6861SY,pressure,MPa,0.530752,0.545147,assumed 0..1,0
+low-6000,Q_TRUNK,MFE600-E,signed_velocity_DN,m/s,0.086169,0.228913,,
+low-6000,Q_BAL,MFE600-E,signed_velocity_DN,m/s,-0.068729,0.105391,,
+low-6000,Q_P041,MFE600-E,signed_velocity_DN,m/s,-0.142831,-0.034859,,
+low-6000,Q_P071,MFE600-E,signed_velocity_DN,m/s,-0.291831,-0.060179,,
+low-6000,Q_INLET,MFE600-E,signed_velocity_DN,m/s,0.131832,0.521693,,
+low-6000,Q_P006,MFE600-E,signed_velocity_DN,m/s,-0.065159,-0.007058,,
+low-6000,Q_P010,MFE600-E,signed_velocity_DN,m/s,-0.212622,-0.046406,,
+low-6000,Q_P015,MFE600-E,signed_velocity_DN,m/s,-0.014694,0.009714,,
+low-6000,Q_P026,MFE600-E,signed_velocity_DN,m/s,-0.352422,-0.0855,,
+low-6000,Q_P027,MFE600-E,signed_velocity_DN,m/s,-0.15952,-0.045505,,
+low-6000,Q_P032,MFE600-E,signed_velocity_DN,m/s,-0.058277,0.010385,,
+low-6000,Q_P035,MFE600-E,signed_velocity_DN,m/s,-0.016484,-0.002117,,
+low-6000,Q_P046,MFE600-E,signed_velocity_DN,m/s,0.101308,0.415279,,
+low-6000,Q_P051,MFE600-E,signed_velocity_DN,m/s,-0.075465,0.007465,,
+low-6000,Q_P055,MFE600-E,signed_velocity_DN,m/s,-0.050484,-0.006149,,
+low-6000,Q_P070,MFE600-E,signed_velocity_DN,m/s,-0.079081,-0.030567,,
+low-6000,Q_P083,MFE600-E,signed_velocity_DN,m/s,-0.080292,-0.022141,,
+low-6000,Q_P087,MFE600-E,signed_velocity_DN,m/s,-0.083952,-0.008897,,
+low-6000,Q_P131,MFE600-E,signed_velocity_DN,m/s,-0.126525,-0.024366,,
+low-6000,Q_P133,MFE600-E,signed_velocity_DN,m/s,0.040762,0.091493,,
+low-6000,Q_INLET2,MFE600-E,signed_velocity_DN,m/s,0.073956,0.401065,,
+low-6000,Q_P074B,Ningbo DN250 R400,flow,m3/h,11.185524,51.0198,Q2..Q3,0
+low-6000,Q_P106B,Ningbo DN250 R400,flow,m3/h,16.029559,64.677812,Q2..Q3,0
+low-6000,V1,base,flow,m3/h,120.54901,397.817731,,
+low-6000,V1,base,head,m,30.332705,30.770276,,
+high-15000,PRV_N,Yx741X-10,outlet,MPa,0.286746,0.345586,0.1..0.8,0
+high-15000,PRV_N,Yx741X-10,pressure_difference,MPa,0.133275,0.254178,>=0.05,0
+high-15000,PRV_S,Yx741X-10,outlet,MPa,0.301849,0.360689,0.1..0.8,0
+high-15000,PRV_S,Yx741X-10,pressure_difference,MPa,0.119644,0.253725,>=0.05,0
+high-15000,P_OUT,MPM6861SY,pressure,MPa,0.329055,0.335115,assumed 0..1,0
+high-15000,P_SW,MPM6861SY,pressure,MPa,0.419289,0.425151,assumed 0..1,0
+high-15000,P_DN_N,MPM6861SY,pressure,MPa,0.286746,0.345586,assumed 0..1,0
+high-15000,P_DN_S,MPM6861SY,pressure,MPa,0.301849,0.360689,assumed 0..1,0
+high-15000,P_J7432437673,MPM6861SY,pressure,MPa,0.226491,0.240024,assumed 0..1,0
+high-15000,P_J7433588793,MPM6861SY,pressure,MPa,0.405421,0.464325,assumed 0..1,0
+high-15000,P_J1939924901,MPM6861SY,pressure,MPa,0.451866,0.496927,assumed 0..1,0
+high-15000,P_J2032541091,MPM6861SY,pressure,MPa,0.385813,0.518646,assumed 0..1,0
+high-15000,P_J7771908322,MPM6861SY,pressure,MPa,0.280521,0.401384,assumed 0..1,0
+high-15000,P_J2032644252,MPM6861SY,pressure,MPa,0.464988,0.529542,assumed 0..1,0
+high-15000,Q_TRUNK,MFE600-E,signed_velocity_DN,m/s,0.212678,0.555881,,
+high-15000,Q_BAL,MFE600-E,signed_velocity_DN,m/s,-0.217048,0.084756,,
+high-15000,Q_P041,MFE600-E,signed_velocity_DN,m/s,-0.385723,-0.117069,,
+high-15000,Q_P071,MFE600-E,signed_velocity_DN,m/s,-0.707833,-0.218219,,
+high-15000,Q_INLET,MFE600-E,signed_velocity_DN,m/s,0.380956,1.180883,,
+high-15000,Q_P006,MFE600-E,signed_velocity_DN,m/s,-0.161831,-0.029136,,
+high-15000,Q_P010,MFE600-E,signed_velocity_DN,m/s,-0.503328,-0.138086,,
+high-15000,Q_P015,MFE600-E,signed_velocity_DN,m/s,0.01125,0.054678,,
+high-15000,Q_P026,MFE600-E,signed_velocity_DN,m/s,-0.728394,-0.235925,,
+high-15000,Q_P027,MFE600-E,signed_velocity_DN,m/s,-0.35053,-0.115491,,
+high-15000,Q_P032,MFE600-E,signed_velocity_DN,m/s,-0.115256,0.06461,,
+high-15000,Q_P035,MFE600-E,signed_velocity_DN,m/s,-0.072065,-0.012273,,
+high-15000,Q_P046,MFE600-E,signed_velocity_DN,m/s,0.303826,0.917005,,
+high-15000,Q_P051,MFE600-E,signed_velocity_DN,m/s,-0.170856,0.037924,,
+high-15000,Q_P055,MFE600-E,signed_velocity_DN,m/s,-0.197898,-0.030885,,
+high-15000,Q_P070,MFE600-E,signed_velocity_DN,m/s,-0.262049,-0.093903,,
+high-15000,Q_P083,MFE600-E,signed_velocity_DN,m/s,-0.220809,-0.068519,,
+high-15000,Q_P087,MFE600-E,signed_velocity_DN,m/s,-0.26751,-0.036698,,
+high-15000,Q_P131,MFE600-E,signed_velocity_DN,m/s,-0.288529,-0.073777,,
+high-15000,Q_P133,MFE600-E,signed_velocity_DN,m/s,0.091854,0.242676,,
+high-15000,Q_INLET2,MFE600-E,signed_velocity_DN,m/s,0.273339,1.010536,,
+high-15000,Q_P074B,Ningbo DN250 R400,flow,m3/h,34.823518,118.418114,Q2..Q3,0
+high-15000,Q_P106B,Ningbo DN250 R400,flow,m3/h,49.567705,146.256258,Q2..Q3,0
+high-15000,V1,base,flow,m3/h,135.698662,437.769732,,
+high-15000,V1,base,head,m,29.664257,30.28227,,
+high-15000,F1,base,flow,m3/h,324.050884,337.941663,,
+high-15000,F1,base,head,m,29.809983,30.28227,,
+high-15000,F2,base,flow,m3/h,324.050884,336.785015,,
+high-15000,F2,base,head,m,29.849309,30.28227,,

@@ -1,0 +1,2 @@
+f0206a6878952a4b257a2cca5d1fc3c865add1bf999119587c02c14ba202b87c  /private/tmp/NoriaL-rev01-derived/Build/Products/Debug/斗水车.app/Contents/MacOS/斗水车
+e890bc2f84fabbf21068ab6805dd60734c63e8d4b57516aadcad8d64f637465e  /private/tmp/NoriaL-rev01-derived/Build/Products/Debug/斗水车.app/Contents/MacOS/斗水车.debug.dylib

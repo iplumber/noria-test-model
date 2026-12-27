@@ -1,0 +1,32 @@
+earlier/saved-equipment (112, 156, 24159, 278) max offset m 0.0
+update/memory (112, 148, 24159, 276) max offset m 0.0
+update/equipment-saved (112, 156, 24159, 278) max offset m 0.0
+update/check (112, 156, 24159, 278) max offset m 0.0
+earlier/unsaved vertices 276 max offset m 0.0
+update/memory22 vertices 278 max offset m 0.0
+update/reopen22 vertices 278 max offset m 0.0
+direct/second vertices 278 max offset m 0.0
+as-gpm GPM ok
+empty LPS ok
+network.enp nodes/links/bends 112 156 278 offsets 0.0 0.0
+revenue and observations PASS 91 13200000 2952
+network.enp nodes/links/bends 112 156 278 offsets 0.0 0.0
+revenue and observations PASS 91 13200000 2952
+NRTS byte-identical False sha256 9d51e0c77aafd8082f89aa566584cf70259af8de40014d549c26a7a78c4375cc d1f362a48b7e3c18bb5315a5578bbd9bb10fbc9b4512355139137c5030c58c4f
+[PATTERNS] 13 0.0
+[CURVES] 4 0.0
+[EMITTERS] 8 0.0
+Fixed m3/day 14100.000000026293
+N desktop first vs reopened 3.814697265625e-06
+L desktop first vs reopened 2.1219253540039062e-05
+N max delta (7.468459399717631e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+N max delta (7.468458429826796e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+ep22 N desktop vs export (7.530706970015899e-05, 72000, 'J7771908228', 2) export vs original 0.0
+ep22 L desktop vs export (0.00031481488092865995, 47700, 'P110', 1) export vs original 0.0
+ep22 pump m3 15036.966584282069 DMA max L/s 0.00042262953798921643 SCADA maximum [('m', 3.915715259950048e-05), ('L/s', 0.00027348211399669253)]
+ep30 N desktop vs export (3.6043806304064674e-06, 40500, 'S1939924913_7771908349_0', 1) export vs original 2.627706400915031e-06
+ep30 L desktop vs export (2.1193174409184223e-05, 40500, 'BAL', 1) export vs original 1.104684489017238e-05
+ep30 pump m3 15036.961744691052 DMA max L/s 6.702717078255205e-06 SCADA maximum [('m', 8.580760990639646e-07), ('L/s', 7.285626992370453e-06)]
+PASS (file and numerical checks only)

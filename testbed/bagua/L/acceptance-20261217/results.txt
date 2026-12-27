@@ -1,0 +1,51 @@
+start GPM true 0
+tank added/updated 1 0
+T1 78.74015748031496 4110.892388451443 P001 5.748031496062993 nodes 112 links 148
+tank added/updated 0 1
+T1 98.42519685039369 4110.892388451443 P001 5.748031496062993 nodes 112 links 148
+tank added/updated 0 1
+T1 78.74015748031496 4110.892388451443 P001 5.748031496062993 nodes 112 links 148
+import 147
+units Optional("GPM")
+T1 78.7402 4110.8924 P001 5.748 nodes 112 links 148
+exit 2
+
+start GPM false 0
+tank added/updated 1 0
+T1 78.74015748031496 4110.892388451443 P001 5.748031496062993 nodes 112 links 148
+tank added/updated 0 1
+T1 98.42519685039369 4110.892388451443 P001 5.748031496062993 nodes 112 links 148
+tank added/updated 0 1
+T1 78.74015748031496 4110.892388451443 P001 5.748031496062993 nodes 112 links 148
+import 147
+units Optional("GPM")
+T1 78.7402 4110.8924 P001 5.748 nodes 112 links 148
+exit 2
+
+start LPS false 0
+tank added/updated 1 0
+T1 24.000000000000004 1253.0 P001 146.0 nodes 112 links 148
+tank added/updated 0 1
+T1 29.999999999999996 1253.0 P001 146.0 nodes 112 links 148
+tank added/updated 0 1
+T1 24.000000000000004 1253.0 P001 146.0 nodes 112 links 148
+import 147
+units Optional("LPS")
+T1 24.000000000000004 1253.0 P001 146.0 nodes 112 links 148
+reopen 147 Optional(32644)
+PASS
+exit 0
+
+start LPS true 0
+tank added/updated 1 0
+T1 24.000000000000004 1253.0 P001 146.0 nodes 112 links 148
+tank added/updated 0 1
+T1 29.999999999999996 1253.0 P001 146.0 nodes 112 links 148
+tank added/updated 0 1
+T1 24.000000000000004 1253.0 P001 146.0 nodes 112 links 148
+import 147
+units Optional("LPS")
+T1 24.000000000000004 1253.0 P001 146.0 nodes 112 links 148
+reopen 147 Optional(32644)
+PASS
+exit 0

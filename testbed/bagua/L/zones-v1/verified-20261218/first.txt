@@ -1,0 +1,30 @@
+Bagua-L-high-v1.enp
+nodes changed spatial assignments 0
+meters changed spatial assignments 0
+max vertex offset m 0
+Bagua-L-high-v1.enp 7 rings loaded; IDs, levels and parents match; membership rows 0
+WKT = GeoJSON 135 [566920, 4784205]
+24159 meters; net L 13200000 excluded master L 5199336
+flow 2136 observations and timestamps match
+pressure 816 observations and timestamps match
+A13646 J2032541207 H3
+A13680 J2032541207 H3
+A13683 J2032541207 H3
+A13744 J2032541207 H3
+A16203 J7771908318 L2
+A16211 J7771908318 H2
+PASS 311 original exceptions preserved, 278 bends unchanged
+Bagua-zones-high.enp
+nodes changed spatial assignments 0
+meters changed spatial assignments 0
+max vertex offset m 0
+Bagua-zones-high.enp 7 rings loaded; IDs, levels and parents match; membership rows 0
+WKT = GeoJSON 135 [566920, 4784205]
+24159 meters; net L 13200000 excluded master L 5199336
+A13646 J2032541207 H3
+A13680 J2032541207 H3
+A13683 J2032541207 H3
+A13744 J2032541207 H3
+A16203 J7771908318 L2
+A16211 J7771908318 H2
+PASS 311 original exceptions preserved, 278 bends unchanged

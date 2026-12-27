@@ -1,0 +1,238 @@
+Test Suite 'Selected tests' started at 2026-12-21 11:25:09.585.
+Test Suite 'EPANET3AppUITests.xctest' started at 2026-12-21 11:25:09.586.
+Test Suite 'CurveTransactionTests' started at 2026-12-21 11:25:09.586.
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testDatabaseFailureRestoresTheEngineCurve]' started.
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testDatabaseFailureRestoresTheEngineCurve]' passed (0.040 seconds).
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testDatabaseReplaceKeepsTypeAndOtherCurves]' started.
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testDatabaseReplaceKeepsTypeAndOtherCurves]' passed (0.042 seconds).
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testDeleteRefusesAPumpCurveAndShiftsLaterIndexes]' started.
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testDeleteRefusesAPumpCurveAndShiftsLaterIndexes]' passed (0.003 seconds).
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testDeleteRefusesATankVolumeCurve]' started.
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testDeleteRefusesATankVolumeCurve]' passed (0.002 seconds).
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testDeletingAnEarlierCurveKeepsTheSameGeneralPurposeValveCurve]' started.
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testDeletingAnEarlierCurveKeepsTheSameGeneralPurposeValveCurve]' passed (0.002 seconds).
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testInpSnapshotReplacesOnlyTheCurveSection]' started.
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testInpSnapshotReplacesOnlyTheCurveSection]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testReplaceKeepsOldPointsWhenTheNewShapeIsRejected]' started.
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testReplaceKeepsOldPointsWhenTheNewShapeIsRejected]' passed (0.003 seconds).
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testSavedInpKeepsTheCurveType]' started.
+Test Case '-[EPANET3AppUITests.CurveTransactionTests testSavedInpKeepsTheCurveType]' passed (0.003 seconds).
+Test Suite 'CurveTransactionTests' passed at 2026-12-21 11:25:09.684.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.096 (0.097) seconds
+Test Suite 'Epanet22InpExportTests' started at 2026-12-21 11:25:09.684.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testChineseIdRemapped]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testChineseIdRemapped]' passed (0.001 seconds).
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testControlsRewriteNodeAndLink]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testControlsRewriteNodeAndLink]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testCurveTypeLineBecomesAComment]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testCurveTypeLineBecomesAComment]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testDdaRequiredPressureZeroIsOmittedForOfficial22]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testDdaRequiredPressureZeroIsOmittedForOfficial22]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testEmitterKeepsCoefficientOnly]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testEmitterKeepsCoefficientOnly]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testEmptyTagFillsLegalOriginalId]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testEmptyTagFillsLegalOriginalId]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testEmptyTagSkipsIllegalOriginalId]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testEmptyTagSkipsIllegalOriginalId]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testGeneratedIdSkipsKeptCollision]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testGeneratedIdSkipsKeptCollision]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testLeakagesSectionOmitted]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testLeakagesSectionOmitted]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testLegalAsciiIdKept]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testLegalAsciiIdKept]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testLongIdRemappedAndReferencesRewritten]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testLongIdRemappedAndReferencesRewritten]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testNonEmptyTagKept]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testNonEmptyTagKept]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testPDAJunctionConvertedWithHint]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testPDAJunctionConvertedWithHint]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testPumpDiameterKeywordIsRemovedForEpanet22]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testPumpDiameterKeywordIsRemovedForEpanet22]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testVariablePatternExpandedAtPatternStep]' started.
+Test Case '-[EPANET3AppUITests.Epanet22InpExportTests testVariablePatternExpandedAtPatternStep]' passed (0.000 seconds).
+Test Suite 'Epanet22InpExportTests' passed at 2026-12-21 11:25:09.688.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.003 (0.004) seconds
+Test Suite 'HydraulicControlTests' started at 2026-12-21 11:25:09.688.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testBadControlLeavesTheOldControls]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testBadControlLeavesTheOldControls]' passed (0.003 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testChangingOnePumpCurvePointChangesFlowAndHead]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testChangingOnePumpCurvePointChangesFlowAndHead]' passed (0.002 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testDatabaseFailureRestoresControls]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testDatabaseFailureRestoresControls]' passed (0.045 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testHigherPriorityWinsAndSamePriorityKeepsTheEarlierRule]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testHigherPriorityWinsAndSamePriorityKeepsTheEarlierRule]' passed (0.003 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testOneThreeAndMultiPointPumpCurvesChangeTheFlow]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testOneThreeAndMultiPointPumpCurvesChangeTheFlow]' passed (0.007 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testOrBindsBeforeAnd]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testOrBindsBeforeAnd]' passed (0.002 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testParameterPagesKeepFourSegments]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testParameterPagesKeepFourSegments]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testPumpSwitchesBetweenPowerAndHeadCurve]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testPumpSwitchesBetweenPowerAndHeadCurve]' passed (0.004 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testRuleChangesResultsAndRemovalRestoresThem]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testRuleChangesResultsAndRemovalRestoresThem]' passed (0.002 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testRuleCountFollowsRuleHeaders]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testRuleCountFollowsRuleHeaders]' passed (0.002 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testRuleOverridesTheSimpleControl]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testRuleOverridesTheSimpleControl]' passed (0.002 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testRuleStepResolvesAgainWhenAnActionChangesStatus]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testRuleStepResolvesAgainWhenAnActionChangesStatus]' passed (0.002 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testSavedRulesComeBack]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testSavedRulesComeBack]' passed (0.004 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testSimpleControlChangesALaterTimestep]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testSimpleControlChangesALaterTimestep]' passed (0.002 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testSwappingHeadlossCurveChangesValveHeadloss]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testSwappingHeadlossCurveChangesValveHeadloss]' passed (0.002 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testTankVolumeCurveAndOverflowRoundTrip]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testTankVolumeCurveAndOverflowRoundTrip]' passed (0.005 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testUndoRestoresCurvePumpControlAndRule]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testUndoRestoresCurvePumpControlAndRule]' passed (0.012 seconds).
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testVolumeCurveChangesStoredVolumeAtTheSameLevel]' started.
+Test Case '-[EPANET3AppUITests.HydraulicControlTests testVolumeCurveChangesStoredVolumeAtTheSameLevel]' passed (0.003 seconds).
+Test Suite 'HydraulicControlTests' passed at 2026-12-21 11:25:09.792.
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.103 (0.104) seconds
+Test Suite 'LineDeviceSHPImportTests' started at 2026-12-21 11:25:09.792.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL1PointValveControlsSurviveConfirmSaveAndExportText]' started.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL1PointValveControlsSurviveConfirmSaveAndExportText]' passed (0.471 seconds).
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL2HighImportCountsVerticesTankAndUnresolvedRefs]' started.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL2HighImportCountsVerticesTankAndUnresolvedRefs]' passed (0.447 seconds).
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL2LowImportAndVertexOffset]' started.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL2LowImportAndVertexOffset]' passed (0.453 seconds).
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL2MissingEndAndReversePumpsAreNotWrittenAsIsolatedPumps]' started.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL2MissingEndAndReversePumpsAreNotWrittenAsIsolatedPumps]' passed (0.299 seconds).
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL2OpenStatusTankPrecisionAndReportSurviveSave]' started.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL2OpenStatusTankPrecisionAndReportSurviveSave]' passed (0.425 seconds).
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL2PreferPointKeepsBranchedLineValves]' started.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL2PreferPointKeepsBranchedLineValves]' passed (0.190 seconds).
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL2SaveReopenThenRuntimeClearsUnresolvedRefs]' started.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL2SaveReopenThenRuntimeClearsUnresolvedRefs]' passed (0.467 seconds).
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL2ThenRuntimeClearsUnresolvedRefs]' started.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testL2ThenRuntimeClearsUnresolvedRefs]' passed (0.517 seconds).
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testLineValveAndPumpFieldsFollowLayer]' started.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testLineValveAndPumpFieldsFollowLayer]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testMixedOriginalAndBrokenPumpRowsReportDuplicate]' started.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testMixedOriginalAndBrokenPumpRowsReportDuplicate]' passed (0.069 seconds).
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testPointPumpSampleStoresAndReopens]' started.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testPointPumpSampleStoresAndReopens]' passed (0.136 seconds).
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testReverseAndMissingEndGeometryAreReported]' started.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testReverseAndMissingEndGeometryAreReported]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testSimpleLineKeepAndPreferPointThenSimplePoint]' started.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testSimpleLineKeepAndPreferPointThenSimplePoint]' passed (0.686 seconds).
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testUnknownValveTypeIsNotTreatedAsTCV]' started.
+Test Case '-[EPANET3AppUITests.LineDeviceSHPImportTests testUnknownValveTypeIsNotTreatedAsTCV]' passed (0.000 seconds).
+Test Suite 'LineDeviceSHPImportTests' passed at 2026-12-21 11:25:13.954.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 4.160 (4.162) seconds
+Test Suite 'NetworkSHPImportRulesTests' started at 2026-12-21 11:25:13.954.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testBeijing54IsIdentifiedButNotTransformed]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testBeijing54IsIdentifiedButNotTransformed]' passed (0.001 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testColumnDictionaryUpdatesTheSameNameInPlace]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testColumnDictionaryUpdatesTheSameNameInPlace]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testDiameterTextKeepsTheNumberAndDropsThePrefix]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testDiameterTextKeepsTheNumberAndDropsThePrefix]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testDuplicateTruncatedNamesAndElevenASCIIAreNotAutoFilled]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testDuplicateTruncatedNamesAndElevenASCIIAreNotAutoFilled]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testEndpointChoiceFollowsTheIdentifierWhenPresent]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testEndpointChoiceFollowsTheIdentifierWhenPresent]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testExistingCoordinatesDoNotSilentlyTakeAFileCoordinateSystem]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testExistingCoordinatesDoNotSilentlyTakeAFileCoordinateSystem]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testGBKFieldNamesStayAlignedWithTheirValues]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testGBKFieldNamesStayAlignedWithTheirValues]' passed (0.002 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testGeographicLengthIsMeters]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testGeographicLengthIsMeters]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testGroundElevationMapsToElevationAndCaliberOnlyToPipeDiameter]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testGroundElevationMapsToElevationAndCaliberOnlyToPipeDiameter]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testIllegalTransformedLatitudeIsRejected]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testIllegalTransformedLatitudeIsRejected]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testLaterFileSeesTheCoordinateSystemAdoptedByAnEarlierPointFile]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testLaterFileSeesTheCoordinateSystemAdoptedByAnEarlierPointFile]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testLengthUnitFollowsProjectFlowUnits]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testLengthUnitFollowsProjectFlowUnits]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testLongestPolylinePartUsesGeometryLength]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testLongestPolylinePartUsesGeometryLength]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testMissingFalseEastingIsNotGivenACatalogCode]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testMissingFalseEastingIsNotGivenACatalogCode]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testPointNumberBeatsGenericIdentifierUnlessTheDictionarySaysOtherwise]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testPointNumberBeatsGenericIdentifierUnlessTheDictionarySaysOtherwise]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testProjectionParametersRecognizeAGaussKrugerZone]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testProjectionParametersRecognizeAGaussKrugerZone]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testQGISNamesKeepTheFileEncodingOnCellValues]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testQGISNamesKeepTheFileEncodingOnCellValues]' passed (0.001 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testQGISTenByteNameWithANullIsNotReadAsAnotherEncoding]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testQGISTenByteNameWithANullIsNotReadAsAnotherEncoding]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testQGISThreeCharacterKeysMapValveFieldsAndSkipAmbiguousOrShortNames]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testQGISThreeCharacterKeysMapValveFieldsAndSkipAmbiguousOrShortNames]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testQGISThreeCharacterNamesSuggestTheMatchingEnd]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testQGISThreeCharacterNamesSuggestTheMatchingEnd]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testReadsEPSGAndStripsNonASCIIIdentifiers]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testReadsEPSGAndStripsNonASCIIIdentifiers]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testSavedMapAndExistingSynonymsComeBeforeTheThreeCharacterList]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testSavedMapAndExistingSynonymsComeBeforeTheThreeCharacterList]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testSuggestsProjectThenMachineThenSynonym]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testSuggestsProjectThenMachineThenSynonym]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testTenByteCutStaysOnTheOtherEncodingAndBlankNamesAreNumbered]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testTenByteCutStaysOnTheOtherEncodingAndBlankNamesAreNumbered]' passed (0.001 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testThirtyOneChineseCharactersRoundTripThroughTheEngine]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testThirtyOneChineseCharactersRoundTripThroughTheEngine]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testUnitsKeepEmptyValuesAndConvertFiniteNumbers]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testUnitsKeepEmptyValuesAndConvertFiniteNumbers]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testUnrecognizedProjectionIsNotImportedAsProjectCoordinates]' started.
+Test Case '-[EPANET3AppUITests.NetworkSHPImportRulesTests testUnrecognizedProjectionIsNotImportedAsProjectCoordinates]' passed (0.000 seconds).
+Test Suite 'NetworkSHPImportRulesTests' passed at 2026-12-21 11:25:13.963.
+	 Executed 27 tests, with 0 failures (0 unexpected) in 0.008 (0.009) seconds
+Test Suite 'PointDeviceSHPImportTests' started at 2026-12-21 11:25:13.963.
+Test Case '-[EPANET3AppUITests.PointDeviceSHPImportTests testClassifiedRowsSkipOrBecomeNodesAndPumpsDoNotInventSpeed]' started.
+Test Case '-[EPANET3AppUITests.PointDeviceSHPImportTests testClassifiedRowsSkipOrBecomeNodesAndPumpsDoNotInventSpeed]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.PointDeviceSHPImportTests testMissingKindIgnoresSettingsAndOpeningIsNotAThrottleCoefficient]' started.
+Test Case '-[EPANET3AppUITests.PointDeviceSHPImportTests testMissingKindIgnoresSettingsAndOpeningIsNotAThrottleCoefficient]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.PointDeviceSHPImportTests testMixedPointValuesSuggestDestinationsWithoutGuessingDrainOrOutlet]' started.
+Test Case '-[EPANET3AppUITests.PointDeviceSHPImportTests testMixedPointValuesSuggestDestinationsWithoutGuessingDrainOrOutlet]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.PointDeviceSHPImportTests testOnlyNumbersThatAreStoredHaveToParse]' started.
+Test Case '-[EPANET3AppUITests.PointDeviceSHPImportTests testOnlyNumbersThatAreStoredHaveToParse]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.PointDeviceSHPImportTests testSavedChoiceWinsOverSuggestionAndGeometryClassesStayDistinct]' started.
+Test Case '-[EPANET3AppUITests.PointDeviceSHPImportTests testSavedChoiceWinsOverSuggestionAndGeometryClassesStayDistinct]' passed (0.000 seconds).
+Test Case '-[EPANET3AppUITests.PointDeviceSHPImportTests testWholeValveLayerKeepsUnknownKindsAsValvesUntilTheUserChangesThem]' started.
+Test Case '-[EPANET3AppUITests.PointDeviceSHPImportTests testWholeValveLayerKeepsUnknownKindsAsValvesUntilTheUserChangesThem]' passed (0.000 seconds).
+Test Suite 'PointDeviceSHPImportTests' passed at 2026-12-21 11:25:13.964.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'RuntimeParameterImportTests' started at 2026-12-21 11:25:13.964.
+Test Case '-[EPANET3AppUITests.RuntimeParameterImportTests testBadRefBatchFailsAndLeavesGV103Open]' started.
+Test Case '-[EPANET3AppUITests.RuntimeParameterImportTests testBadRefBatchFailsAndLeavesGV103Open]' passed (0.119 seconds).
+Test Case '-[EPANET3AppUITests.RuntimeParameterImportTests testRepeatThenChangePattern]' started.
+Test Case '-[EPANET3AppUITests.RuntimeParameterImportTests testRepeatThenChangePattern]' passed (0.139 seconds).
+Test Case '-[EPANET3AppUITests.RuntimeParameterImportTests testRuntimeIncTwiceDoesNotDuplicateAndSaveReopenKeepsValues]' started.
+Test Case '-[EPANET3AppUITests.RuntimeParameterImportTests testRuntimeIncTwiceDoesNotDuplicateAndSaveReopenKeepsValues]' passed (0.357 seconds).
+Test Case '-[EPANET3AppUITests.RuntimeParameterImportTests testSelectInpOnlyStatusCancelAndConfirmLeaveDemandAndElevation]' started.
+Test Case '-[EPANET3AppUITests.RuntimeParameterImportTests testSelectInpOnlyStatusCancelAndConfirmLeaveDemandAndElevation]' passed (0.312 seconds).
+Test Case '-[EPANET3AppUITests.RuntimeParameterImportTests testUnitsAndBadCurveLeaveOriginalValues]' started.
+Test Case '-[EPANET3AppUITests.RuntimeParameterImportTests testUnitsAndBadCurveLeaveOriginalValues]' passed (0.112 seconds).
+Test Suite 'RuntimeParameterImportTests' passed at 2026-12-21 11:25:15.003.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 1.039 (1.039) seconds
+Test Suite 'SHPImportReleaseTests' started at 2026-12-21 11:25:15.003.
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testABentPipeIsJudgedByItsVerticesNotTheEndpointChord]' started.
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testABentPipeIsJudgedByItsVerticesNotTheEndpointChord]' passed (0.049 seconds).
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testClassifiedPointsBecomeValvesAndPumpsAfterThePipesAreConnected]' started.
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testClassifiedPointsBecomeValvesAndPumpsAfterThePipesAreConnected]' passed (0.045 seconds).
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testDistrictImportSavesAndRejectsAPartialFile]' started.
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testDistrictImportSavesAndRejectsAPartialFile]' passed (0.098 seconds).
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testEachNetworkObjectImportsAndSurvivesSave]' started.
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testEachNetworkObjectImportsAndSurvivesSave]' passed (0.034 seconds).
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testEachObjectKindRejectsADuplicateFileWithoutWriting]' started.
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testEachObjectKindRejectsADuplicateFileWithoutWriting]' passed (0.017 seconds).
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testMidWriteFailureRollsBackEveryObjectKind]' started.
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testMidWriteFailureRollsBackEveryObjectKind]' passed (0.028 seconds).
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testMissingFieldDuplicateGeometryAndExistingIDLeaveTheProjectUnchanged]' started.
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testMissingFieldDuplicateGeometryAndExistingIDLeaveTheProjectUnchanged]' passed (0.006 seconds).
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testNewNetworkSHPImportKeepsCoordinatesAndRestoresOnUndo]' started.
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testNewNetworkSHPImportKeepsCoordinatesAndRestoresOnUndo]' passed (0.052 seconds).
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testTankDiameterUsesMetersWhilePipeDiameterStaysMillimeters]' started.
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testTankDiameterUsesMetersWhilePipeDiameterStaysMillimeters]' passed (0.044 seconds).
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testUnusedNumbersDoNotDropANodeOrAValveWithoutAKind]' started.
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testUnusedNumbersDoNotDropANodeOrAValveWithoutAKind]' passed (0.042 seconds).
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testWGS84IsProjectedIntoTheDeclaredEngineeringCRS]' started.
+Test Case '-[EPANET3AppUITests.SHPImportReleaseTests testWGS84IsProjectedIntoTheDeclaredEngineeringCRS]' passed (0.005 seconds).
+Test Suite 'SHPImportReleaseTests' passed at 2026-12-21 11:25:15.425.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.421 (0.422) seconds
+Test Suite 'EPANET3AppUITests.xctest' passed at 2026-12-21 11:25:15.425.
+	 Executed 104 tests, with 0 failures (0 unexpected) in 5.831 (5.839) seconds
+Test Suite 'Selected tests' passed at 2026-12-21 11:25:15.425.
+	 Executed 104 tests, with 0 failures (0 unexpected) in 5.831 (5.841) seconds

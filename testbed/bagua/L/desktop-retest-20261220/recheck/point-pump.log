@@ -1,0 +1,7 @@
+junction ["基本需水量": "DEMAND", "编号": "ID", "用水模式": "PATTERN", "高程": "ELEV", "漏点系数": "EMITTER"]
+pipe ["管径": "DIAM", "编号": "ID", "下游节点": "NODE2", "管长": "LENGTH", "上游节点": "NODE1", "局部水头损失": "LOSS", "粗糙系数": "ROUGH", "初始状态": "STATUS"]
+pointpump ["口径": "DIAM", "编号": "ID", "功率": "POWER", "出口管段": "OUTLET", "状态": "STATUS", "进口管段": "INLET", "扬程曲线": "无", "高程": "ELEV", "速度": "SPEED"]
+SHP NetworkSHPBatchOutcome(addedPoints: 2, updatedPoints: 0, addedJunctions: 2, addedReservoirs: 0, addedTanks: 0, updatedJunctions: 0, updatedReservoirs: 0, updatedTanks: 0, skippedJunctions: 0, skippedReservoirs: 0, skippedTanks: 0, addedPipes: 2, updatedPipes: 0, skippedPipes: 0, createdEnds: 0, farEnds: 0, farBeyond: 0, missingNodes: 0, sameNodeEnds: 0, shortPipes: 0, typeMismatches: 0, overlongIdentifiers: 0, unparsedDiameters: 0, coordinateMismatches: 0, skippedPoints: 0, skippedNoCoordinate: 0, skippedNoIdentifier: 0, skippedByMode: 0, duplicateIdentifiers: 0, duplicatePoints: 0, duplicatePipes: 0, addedValves: 0, updatedValves: 0, addedPumps: 1, updatedPumps: 0, skippedByChoice: 0, missingValveKind: 0, undeterminedCalculation: 0, pumpMissingDrive: 0, directionUnconfirmed: 0, pendingReview: 0, deviceConflicts: 0, stationPumps: 0, unparsedDeviceNumbers: 0, addedLineValves: 0, updatedLineValves: 0, addedLinePumps: 0, updatedLinePumps: 0, skippedLineLinks: 0, convertedPointValves: 0, keptLineValves: 0, issues: [], warnings: []) nodes 3 links 2 bends 0
+DIRECTION []
+before ok
+after ok

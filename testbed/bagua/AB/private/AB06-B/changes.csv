@@ -1,0 +1,5 @@
+section,object,attribute,start,end,reference,trial
+[VALVES],PRV_N,setting_m,00:00,07:00,35.24,29.24
+[VALVES],PRV_S,setting_m,00:00,07:00,36.78,30.78
+[CONTROLS],PRV_N,setting_m,23:00,24:00,35.24,29.24
+[CONTROLS],PRV_S,setting_m,23:00,24:00,36.78,30.78

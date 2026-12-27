@@ -1,0 +1,36 @@
+L1-low 0
+RUNTIME ApplyReport(added: 6, updated: 25, same: 6, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+RUNTIME ApplyReport(added: 0, updated: 1, same: 36, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.0651620626449585, prepDiskWriteSeconds:  
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.0620349645614624, prepDiskWriteSeconds:  
+END
+L1-high 0
+RUNTIME ApplyReport(added: 6, updated: 25, same: 6, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+RUNTIME ApplyReport(added: 0, updated: 1, same: 36, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.05687510967254639, prepDiskWriteSeconds: 
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.062126994132995605, prepDiskWriteSeconds 
+END
+L2-low 0
+RUNTIME ApplyReport(added: 6, updated: 28, same: 3, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+RUNTIME ApplyReport(added: 0, updated: 1, same: 36, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.014217972755432129, prepDiskWriteSeconds 
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.014989972114562988, prepDiskWriteSeconds 
+END
+L2-high 0
+RUNTIME ApplyReport(added: 6, updated: 28, same: 3, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+RUNTIME ApplyReport(added: 0, updated: 1, same: 36, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.025995969772338867, prepDiskWriteSeconds 
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.02636098861694336, prepDiskWriteSeconds: 
+END
+L3-low 0
+RUNTIME ApplyReport(added: 6, updated: 25, same: 6, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+RUNTIME ApplyReport(added: 0, updated: 1, same: 36, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.1259610652923584, prepDiskWriteSeconds:  
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.10497498512268066, prepDiskWriteSeconds: 
+END
+L3-high 0
+RUNTIME ApplyReport(added: 6, updated: 25, same: 6, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+RUNTIME ApplyReport(added: 0, updated: 1, same: 36, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.07834899425506592, prepDiskWriteSeconds: 
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.07885801792144775, prepDiskWriteSeconds: 
+END

@@ -1,0 +1,38 @@
+/private/tmp/BaguaBEr.NEECnj
+L1-low 0
+RUNTIME ApplyReport(added: 6, updated: 25, same: 6, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+RUNTIME ApplyReport(added: 0, updated: 0, same: 37, skipped: 0, failed: 0, issues: [], unchanged: true) remaining ok
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.05693995952606201, prepDiskWriteSeconds: 
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.05869400501251221, prepDiskWriteSeconds: 
+END
+L1-high 0
+RUNTIME ApplyReport(added: 6, updated: 25, same: 6, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+RUNTIME ApplyReport(added: 0, updated: 0, same: 37, skipped: 0, failed: 0, issues: [], unchanged: true) remaining ok
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.06315398216247559, prepDiskWriteSeconds: 
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.06527507305145264, prepDiskWriteSeconds: 
+END
+L2-low 0
+RUNTIME ApplyReport(added: 6, updated: 28, same: 3, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+RUNTIME ApplyReport(added: 0, updated: 0, same: 37, skipped: 0, failed: 0, issues: [], unchanged: true) remaining ok
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.01186990737915039, prepDiskWriteSeconds: 
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.013288021087646484, prepDiskWriteSeconds 
+END
+L2-high 0
+RUNTIME ApplyReport(added: 6, updated: 28, same: 3, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+RUNTIME ApplyReport(added: 0, updated: 0, same: 37, skipped: 0, failed: 0, issues: [], unchanged: true) remaining ok
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.014690041542053223, prepDiskWriteSeconds 
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.013869047164916992, prepDiskWriteSeconds 
+END
+L3-low 0
+RUNTIME ApplyReport(added: 6, updated: 25, same: 6, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+RUNTIME ApplyReport(added: 0, updated: 0, same: 37, skipped: 0, failed: 0, issues: [], unchanged: true) remaining ok
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.05967998504638672, prepDiskWriteSeconds: 
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.054400086402893066, prepDiskWriteSeconds 
+END
+L3-high 0
+RUNTIME ApplyReport(added: 6, updated: 25, same: 6, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+RUNTIME ApplyReport(added: 0, updated: 0, same: 37, skipped: 0, failed: 0, issues: [], unchanged: true) remaining ok
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.05256009101867676, prepDiskWriteSeconds: 
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.05381596088409424, prepDiskWriteSeconds: 
+END
+Desktop UI steps still required. See /Users/iamxp/xcode-cursor/testModel/testbed/bagua/L/desktop-retest-20261221/README.md

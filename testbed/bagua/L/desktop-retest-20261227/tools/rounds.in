@@ -1,0 +1,58 @@
+ static func run() async throws {
+  let args=CommandLine.arguments
+  let folder=w.appendingPathComponent(args[1])
+  let enp=folder.appendingPathComponent("network.enp")
+  let saved=folder.appendingPathComponent("saved.enp")
+  let runtime=w.appendingPathComponent("data/"+args[2]+"/runtime.inc")
+  let isE=args[2].hasPrefix("L2")
+  for stage in isE ? ["repeat"] : ["fast","slow","saveas","reopen"] {
+   let a=try await load(stage=="reopen" ? saved:enp)
+   print("LOAD",stage,a.pointDeviceGeometryTolerance,a.fullControlText())
+   guard abs(a.pointDeviceGeometryTolerance-0.1)<1e-9, a.fullControlText().split(separator:"\n").count==4 else { throw failure("load control") }
+   a.errorMessage=nil
+   a.runCalculation()
+   for _ in 0..<2000 {if !a.isRunning {break};try await Task.sleep(nanoseconds:30_000_000)}
+   guard case .success = a.runResult else {throw failure("run "+(a.errorMessage ?? ""))}
+   if isE {
+    let changed=folder.appendingPathComponent("changed.inc")
+    try String(contentsOf:runtime).replacingOccurrences(of:"ACCURACY 0.00001",with:"ACCURACY 0.00002").write(to:changed,atomically:true,encoding:.utf8)
+    for f in [runtime,runtime,changed] {
+     let edited=a.hasUnsavedChanges
+     a.beginRuntimeParameterPreview(path:f.path)
+     guard let doc=a.runtimeParameterPreview, doc.items.count==37 else {throw failure("preview")}
+     print("DIFF",doc.items.filter{$0.status != .same}.map{$0.objectID})
+     a.selectRuntimeParameterItems(mode:.allValid)
+     a.selectRuntimeParameterItems(mode:.overwriteConflicts)
+     let r=a.confirmRuntimeParameterImport()
+     print(f.lastPathComponent,r,"edited",edited,a.hasUnsavedChanges,"result",a.runResult != nil,"message",a.errorMessage ?? "none","accuracy",try a.project!.getOption(param:.accuracy))
+     if f==runtime {
+      guard r.unchanged,r.same==37,r.updated==0,a.hasUnsavedChanges==edited,a.runResult != nil,a.errorMessage==nil else {throw failure("repeat")}
+     } else {
+      guard r.updated==1,r.failed==0,r.same==36,abs(try a.project!.getOption(param:.accuracy)-0.00002)<1e-12 else {throw failure("change")}
+     }
+    }
+    a.enpDatabase?.close()
+    continue
+   }
+   if stage=="slow" { a._testMarkAllSlicesDirty() }
+   let dst=stage=="saveas" || stage=="reopen" ? saved : enp
+   if stage != "reopen" {
+    try a._testWriteProjectToENP(dst.path)
+    print("SAVE",stage,"fast",a.lastSaveUsedFastPath,a.fullControlText())
+   }
+   try a.project!.configureNoriaInpExport(version:"1.0",sectionFractionDigits:[:],defaultFractionDigits:12)
+   let u=folder.appendingPathComponent(stage+".inp")
+   try a.saveExpandedPointValveInp(to:u.path)
+   let ctx=a.makeEpanet22ExportContext(project:a.project!)
+   let x=Epanet22InpExport.export(inp:try String(contentsOf:u),context:ctx)
+   try x.text.write(to:folder.appendingPathComponent(stage+"22.inp"),atomically:true,encoding:.utf8)
+   a.enpDatabase?.close()
+   if stage=="fast" {
+    for ext in ["enp","enp-ts"] {
+     try FileManager.default.copyItem(at:folder.appendingPathComponent("network."+ext),to:folder.appendingPathComponent("fast."+ext))
+    }
+   }
+  }
+  print("END")
+ }
+}

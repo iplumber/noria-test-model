@@ -1,0 +1,77 @@
+simple ep22 recheck/simple-line first22.inp J 29.9823992562252 B 5.00000000001198
+simple ep22 recheck/simple-line again22.inp J 29.9823992562252 B 5.00000000001198
+simple ep22 recheck/simple-point first22.inp J 29.9823992562252 B 5.00000000001198
+simple ep22 recheck/simple-point again22.inp J 29.9823992562252 B 5.00000000001198
+simple ep22 recheck/convert first22.inp J 29.9823992562252 B 5.00000000001198
+simple ep22 recheck/convert again22.inp J 29.9823992562252 B 5.00000000001198
+simple ep30 recheck/simple-line first22.inp J 29.9823992562296 B 4.99999999996793
+simple ep30 recheck/simple-line again22.inp J 29.9823992562296 B 4.99999999996793
+simple ep30 recheck/simple-point first22.inp J 29.9823992562296 B 4.99999999996793
+simple ep30 recheck/simple-point again22.inp J 29.9823992562296 B 4.99999999996793
+simple ep30 recheck/convert first22.inp J 29.9823992562296 B 4.99999999996793
+simple ep30 recheck/convert again22.inp J 29.9823992562296 B 4.99999999996793
+extra-L1/first.enp [(0, 'LINK PRV_N 36.24 AT TIME 7:00'), (1, 'LINK PRV_N 29.24 AT TIME 23:00'), (2, 'LINK PRV_S 36.78 AT TIME 7:00'), (3, 'LINK PRV_S 30.78 AT TIME 23:00')]
+extra-L1/network.enp [(0, 'LINK PRV_N 36.24 AT TIME 7:00'), (1, 'LINK PRV_N 29.24 AT TIME 23:00'), (2, 'LINK PRV_S 36.78 AT TIME 7:00'), (3, 'LINK PRV_S 30.78 AT TIME 23:00')]
+extra-L2/first.enp [(0, 'LINK PRV_N 36.24 AT TIME 7:00'), (1, 'LINK PRV_N 29.24 AT TIME 23:00'), (2, 'LINK PRV_S 36.78 AT TIME 7:00'), (3, 'LINK PRV_S 30.78 AT TIME 23:00')]
+extra-L2/network.enp [(0, 'LINK PRV_N 36.24 AT TIME 7:00'), (1, 'LINK PRV_N 29.24 AT TIME 23:00'), (2, 'LINK PRV_S 36.78 AT TIME 7:00'), (3, 'LINK PRV_S 30.78 AT TIME 23:00')]
+ui-L1-high/network.enp [(0, 'LINK PRV_N 35.24 AT TIME 7:00'), (1, 'LINK PRV_N 29.24 AT TIME 23:00'), (2, 'LINK PRV_S 36.78 AT TIME 7:00'), (3, 'LINK PRV_S 30.78 AT TIME 23:00')]
+ui-L1-low/network.enp [(0, 'LINK PRV_N 35.24 AT TIME 7:00'), (1, 'LINK PRV_N 29.24 AT TIME 23:00'), (2, 'LINK PRV_S 36.78 AT TIME 7:00'), (3, 'LINK PRV_S 30.78 AT TIME 23:00')]
+ui-L2-high/network.enp [(0, 'LINK PRV_N 35.24 AT TIME 7:00'), (1, 'LINK PRV_N 29.24 AT TIME 23:00'), (2, 'LINK PRV_S 36.78 AT TIME 7:00'), (3, 'LINK PRV_S 30.78 AT TIME 23:00')]
+single-L1/first.enp [(0, 'LINK PRV_N 35.24 AT TIME 7:00'), (1, 'LINK PRV_N 29.24 AT TIME 23:00'), (2, 'LINK PRV_S 36.78 AT TIME 7:00'), (3, 'LINK PRV_S 30.78 AT TIME 23:00')]
+single-L1/network.enp [(0, 'LINK PRV_N 35.24 AT TIME 7:00'), (1, 'LINK PRV_N 29.24 AT TIME 23:00'), (2, 'LINK PRV_S 36.78 AT TIME 7:00'), (3, 'LINK PRV_S 30.78 AT TIME 23:00')]
+notation/first.enp [(0, 'LINK PRV_N 35.24 AT TIME 7:00'), (1, 'LINK PRV_N 29.24 AT TIME 23:00'), (2, 'LINK PRV_S 36.78 AT TIME 7:00'), (3, 'LINK PRV_S 30.78 AT TIME 23:00')]
+notation/network.enp [(0, 'LINK PRV_N 35.24 AT TIME 7:00'), (1, 'LINK PRV_N 29.24 AT TIME 23:00'), (2, 'LINK PRV_S 36.78 AT TIME 7:00'), (3, 'LINK PRV_S 30.78 AT TIME 23:00')]
+recheck/L2-high/gis.enp controls 0
+recheck/L2-high/first.enp controls 4
+recheck/L2-high/network.enp controls 4
+L2-high first22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.0 0.0 0.0 0.0 0.00608888 0.00060811 35.24 29.24
+L2-high first22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.0 0.0 6.619e-05 0.00039642 9.2e-06 1.022e-05 35.24 29.24
+L2-high again22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.0 0.0 0.0 0.0 0.00637864 0.00052921 35.24 29.24
+L2-high again22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.0 0.0 7.818e-05 0.0003381 2.399e-05 1.283e-05 35.24 29.24
+L2-high network_epanet22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.0 0.0 0.0 0.0 0.00637864 0.00052921 35.24 29.24
+L2-high network_epanet22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.0 0.0 7.818e-05 0.0003381 2.399e-05 1.283e-05 35.24 29.24
+recheck/L3-high/gis.enp controls 0
+recheck/L3-high/first.enp controls 4
+recheck/L3-high/network.enp controls 4
+L3-high first22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 7.843e-05 0.00043871 0.0 0.0 0.0066851 0.0005722 35.24 29.24
+L3-high first22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 2.25e-06 1.713e-05 7.941e-05 0.0003751 -0.00011116 1.121e-05 35.24 29.24
+L3-high again22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 6.173e-05 0.00042952 0.0 0.0 0.00589379 0.00060696 35.24 29.24
+L3-high again22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 2.86e-06 2.055e-05 6.694e-05 0.00039566 8.261e-05 1.251e-05 35.24 29.24
+L3-high network_epanet22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 6.173e-05 0.00042952 0.0 0.0 0.00589379 0.00060696 35.24 29.24
+L3-high network_epanet22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 2.86e-06 2.055e-05 6.694e-05 0.00039566 8.261e-05 1.251e-05 35.24 29.24
+recheck/L1-high/gis.enp controls 0
+recheck/L1-high/first.enp controls 4
+recheck/L1-high/network.enp controls 4
+L1-high first22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.00137334 0.00045507 0.0 0.0 0.00753518 0.00063048 35.23966412 29.23967291
+L1-high first22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.00137334 1.595e-05 8.26e-05 0.00042332 -5.877e-05 1.149e-05 35.23966412 29.23967292
+L1-high again22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.00137334 0.00041014 0.0 0.0 0.00603938 0.00060941 35.23966412 29.23967291
+L1-high again22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.00137334 2.139e-05 8.881e-05 0.00032658 -3.175e-05 1.294e-05 35.23966412 29.23967292
+L1-high network_epanet22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.00137334 0.00041014 0.0 0.0 0.00603938 0.00060941 35.23966412 29.23967291
+L1-high network_epanet22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.00137334 2.139e-05 8.881e-05 0.00032658 -3.175e-05 1.294e-05 35.23966412 29.23967292
+recheck/L2-low/gis.enp controls 0
+recheck/L2-low/first.enp controls 4
+recheck/L2-low/network.enp controls 4
+L2-low first22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.0 0.0 0.0 0.0 0.00956431 0.000514 35.24 29.24
+L2-low first22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.0 0.0 4.097e-05 0.00033372 1.044e-05 1.175e-05 35.24 29.24
+L2-low again22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.0 0.0 0.0 0.0 0.00912719 0.00047977 35.24 29.24
+L2-low again22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.0 0.0 4.49e-05 0.00034465 -2.192e-05 1.098e-05 35.24 29.24
+L2-low network_epanet22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.0 0.0 0.0 0.0 0.00912719 0.00047977 35.24 29.24
+L2-low network_epanet22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.0 0.0 4.49e-05 0.00034465 -2.192e-05 1.098e-05 35.24 29.24
+recheck/L3-low/gis.enp controls 0
+recheck/L3-low/first.enp controls 4
+recheck/L3-low/network.enp controls 4
+L3-low first22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 3.906e-05 0.00058572 0.0 0.0 0.00816175 0.00060627 35.24 29.24
+L3-low first22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 1.98e-06 2.475e-05 4.777e-05 0.0004238 4.82e-06 1.287e-05 35.24 29.24
+L3-low again22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 4.524e-05 0.00045943 0.0 0.0 0.00897699 0.00062834 35.24 29.24
+L3-low again22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 1.46e-06 1.664e-05 4.794e-05 0.00038862 -1.48e-06 1.338e-05 35.24 29.24
+L3-low network_epanet22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 4.524e-05 0.00045943 0.0 0.0 0.00897699 0.00062834 35.24 29.24
+L3-low network_epanet22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 1.46e-06 1.664e-05 4.794e-05 0.00038862 -1.48e-06 1.338e-05 35.24 29.24
+recheck/L1-low/gis.enp controls 0
+recheck/L1-low/first.enp controls 4
+recheck/L1-low/network.enp controls 4
+L1-low first22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.00030304 0.00062717 0.0 0.0 0.00757862 0.00060533 35.23993747 29.23994756
+L1-low first22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.00030304 3.545e-05 3.821e-05 0.00039784 9.334e-05 2.005e-05 35.23993747 29.23994756
+L1-low again22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.00030304 0.00063241 0.0 0.0 0.00913596 0.0006828 35.23993747 29.23994756
+L1-low again22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.00030304 2.389e-05 4.679e-05 0.00054527 -2.873e-05 1.277e-05 35.23993747 29.23994756
+L1-low network_epanet22.inp ep22 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.00030304 0.00063241 0.0 0.0 0.00913596 0.0006828 35.23993747 29.23994756
+L1-low network_epanet22.inp ep30 PASS controls 4 vsL2,cross,city_m3,zone_Lps,DN_N(7,23) 0.00030304 2.389e-05 4.679e-05 0.00054527 -2.873e-05 1.277e-05 35.23993747 29.23994756

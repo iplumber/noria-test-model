@@ -1,0 +1,3 @@
+object,field,start,end,reference,trial
+GV103,TCV_setting,00:00,24:00,35.00000000,1
+GV103,override,00:00,24:00,ACTIVE,OPEN

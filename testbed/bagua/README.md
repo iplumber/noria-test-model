@@ -1,4 +1,6 @@
-# 八卦城供水 · 24 小时水力算例
+# 八卦城供水 · 24 小时、连续 7 天与 GIS 建网算例
+
+[面向 EPANET 社区的建设标准](SHARING.md) · [L 两档分区面与营收对照](L/zones-v1/README.md)
 
 首次测试：[A～H 桌面测试速查](QUICKSTART.md) · [I 版综合供水验收步骤](I/README.md) · [I2 高档 INP](I/I2-high-15000/BaguaTown-I2-high-15000.inp)。I 版请复制整个工况目录，以保留同名监测映射和 CSV。
 
@@ -11,8 +13,16 @@
 - [G1 分区计量、G2 压力相关漏损、G3 漏登记联络管](G/README.md)：从 F1 派生，附[分区水量与夜间最小流量](G/daily.csv)和[四道校核练习](G/exercise/README.md)。
 - [H1 用户表量还原、H2 换表与用水变化](H/README.md)：从 G2 派生，附两天的 2.4 万户抄表台账、[Mac 营收导入样本](H/revenue/README.md)和[四道表量校核题](H/exercise/README.md)。
 - [I1 科研、I2 工程](I/README.md)：将 C 泵站与水池分别接入 D 和 H1，核对泵阀联动、调蓄、[五个计量分区](I/districts.csv)及[模拟监测](I/I2-high-15000/devices.csv)。
+- [J 连续 7 天](J/README.md)：[高档 INP](J/reference/J-high-15000/BaguaTown-J-high-15000.inp) · [低档 INP](J/reference/J-low-6000/BaguaTown-J-low-6000.inp)。基于 I2，核对跨日水位、轮泵、周末用水及[留出验证的校核题](J/exercise/README.md)。导入监测请复制整个工况目录。
+- [K 从 SHP 建网](K/README.md)：[K1 首测三层](K/reference/K1-high-15000/32644/) · [K2 工程资产](K/reference/K2-high-15000/) · [11 份异常练习](K/exercise/README.md)。含坐标换算、断联与重建对照，水塔直径请先看 [K-T01](K/diagnostics/README.md)。
 
-以上各版均设 6000 和 15000 m³/d 两档基准日水量。G2、G3、H、I2 实际供水随用户需水、压力和漏量变化。
+- [L 从原始资料建模](L/README.md)：两档 GIS、表位、读数、监测与模型还原。桌面从[高档资料包](L/L-high-15000.zip)开始。
+- [M 国产设备适配](M/README.md)：同型号定速、变频推算试验台及监测仪表与减压阀工况。
+- [N 异常运行](N/README.md)：泄水、关阀、停泵、替代运行、消防、改造、低压供水与水池限位。
+
+独立专项：[AB 智能体工程诊断基准](AB/README.md)。v2.0.0 共 12 专题、30 题，均基于 I2 高档，24 小时、15 分钟，含专设仪表异常、反例及组合诊断。开发方读取[版本清单](AB/manifest.json)；盲测时仅在隔离环境中提供一个[匿名题包](AB/delivery/)，不要共享本工作区。
+
+A2 至 K 各版均设 6000 和 15000 m³/d 两档基准日水量。G2、G3、H、I2、J 实际供水随用户需水、压力和漏量变化。
 
 ## 原 A 版 · 单入口基准
 

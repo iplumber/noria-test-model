@@ -1,0 +1,13 @@
+  Page 1                                    Sun Dec 20 14:07:11 2026
+
+  ******************************************************************
+  *                           E P A N E T                          *
+  *                   Hydraulic and Water Quality                  *
+  *                   Analysis for Pipe Networks                   *
+  *                         Version 2.2                            *
+  ******************************************************************
+  
+  Error 209: illegal node property value -1253 in [TANKS] section:
+  T1	1253	-1253	1	6	24	0
+
+  Error 200: one or more errors in input file

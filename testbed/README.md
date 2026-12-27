@@ -2,6 +2,8 @@
 
 Noria Water Network Testbed · 2026-12-16 开工
 
+**接管入口（2026-12-17）**：[Agent Network 正式交接](AGENT_HANDOVER.md) · [工作规则](AGENTS.md) · [只读核验](VALIDATION.md) · [当前优先级](ROADMAP.md)。本地工作区含尚未提交的工程成果，请勿用新克隆替代。
+
 以公开道路和地形为背景，设计虚构的供水、排水系统。不代表当地实际管线、设施、用户或运行资料，不用于工程设计。既有示例、引擎对照算例和大规模性能算例保持独立。
 
 ## 成果索引与进度｜2026-12-16
@@ -18,13 +20,30 @@ Noria Water Network Testbed · 2026-12-16 开工
 - G 分区计量（DMA）和漏损：[8 份参考模型](bagua/G/README.md)和[4 份校核练习](bagua/G/exercise/README.md)已双引擎复算。含边界计量、夜间最小小时流量、定压与分时调压漏损对照、漏登记联络管。
 - H 用户、水表和水量分配：[2.4 万户、4.78 万人的合成台账](bagua/H/README.md)，含两档两日累计读数、换表、估抄补抄、真实用量变化和[四份校核练习](bagua/H/exercise/README.md)。[Mac 营收导入](bagua/H/revenue/README.md)含 147 表小样、两份全量和待处理样本。
 - I 24 小时综合版：[科研 I1、工程 I2](bagua/I/README.md)各两档，泵站双路配水、水池调蓄、2 个压力区和 5 个计量分区。附完整模拟压力与流量、[监测配置](bagua/I/monitoring.json)和[双引擎结果](bagua/I/summary.csv)。
+- J [连续 7 天工程版](bagua/J/README.md)：[高档](bagua/J/reference/J-high-15000/)和[低档](bagua/J/reference/J-low-6000/)均含逐表日量、完整监测与泵池过程。附[校核题包](bagua/J/exercise/README.md)、[答案](bagua/J/answers/README.md)与[双引擎对照](bagua/J/engines.csv)。
+- K [GIS 建网](bagua/K/README.md)：[K1 双入口](bagua/K/reference/K1-high-15000/32644/)与 [K2 泵池阀](bagua/K/reference/K2-high-15000/)，两档负荷、两种坐标系、[11 份质检练习](bagua/K/exercise/README.md)及[双引擎重建对照](bagua/K/summary.csv)。单列 [K-T01 水塔直径换算复现](bagua/K/diagnostics/README.md)。
+- AB [智能体工程诊断基准](bagua/AB/README.md)：v2.0.0 共 12 专题、30 个独立场景，含水力、仪表、计量、反例和组合诊断。开发方按[版本清单](bagua/AB/manifest.json)取包；盲测仅交付单份[匿名题包](bagua/AB/delivery/)，清单及阅卷资料不得进入被测环境。
 
-后续优先桌面验证与完整数据的连续 7 天工况；GIS 专项可按桌面需求提前。按阶段分别留存可运行参考模型、待校核副本、问题答案和验证结果。每次保存注明日期、输入来源、单位、复算命令与未验收范围；引擎差异用固定编号关联简例、工程案例和原始结果。历史结果与新一轮修复复验分开保存。
+## 本轮 1～5 阶段交付
+
+[八卦城 L 高档桌面验收与可运行工程](bagua/L/desktop-20261217/README.md)（2026-12-17）。已完成桌面重开复算、双引擎和全量营收监测核查，纯桌面路径受更新确认页等问题阻塞。
+
+[斗水车 Mac 四项问题交接](bagua/L/dev-handoff-20261217/README.md) · [首次独立复验](bagua/L/dev-handoff-20261217/retest-20261217/README.md) · [并联泵桌面验收及截图](bagua/L/dev-handoff-20261217/geo01-verified-20261218/README.md)。截至 2026-12-18，四项均在本地开发版验收通过。
+
+[L 高档水塔与 147 表复验（2026-12-17）](bagua/L/acceptance-20261217/README.md) 包含开发库接口结果、英制保存精度差异、ENP 证据和复验命令。
+
+1. 八卦城 [L 从原始资料建模](bagua/L/README.md)：两档 SHP、原始读数、营收快照、设备和监测，清零用户需水后独立还原。脚本双引擎复建通过，实际桌面批导和 ENP 重开待验。
+2. [小谷围底图与选线](xiaoguwei/PLAN.md)：核实旧网问题、道路快照和高程，独立使用 32649。
+3. 八卦城 [M 国产设备](bagua/M/README.md)：250S39A 定速和变频推算试验台、I2 工况核选。未获得适配全工况的完整厂家曲线，暂不替换原泵组。
+4. 八卦城 [N 异常运行](bagua/N/README.md)：10 份全网事件和 2 份水池边界测试，保留隔离点压力及触限时差。
+5. [小谷围 X1](xiaoguwei/README.md)：371 节点、389 条管、三种独立运行日。可先打开[工作日模型](xiaoguwei/X1-weekday.inp)。
+
+优先复核桌面导入、地图与保存重开，核实国产设备资料缺口。第 6 项暂缓，不自动启动。
 
 ## 城市与分工
 
 - [八卦城 BaguaTown](bagua/README.md)：80～120 个节点。日常回归、地图核对、人工复核水量与工况。首批为 24 小时恒定水头供水。
-- 小谷围：目标 300～500 个节点。校园、居住与商业混合用水，工作日、周末和假期对照。作为主要综合算例。
+- [小谷围](xiaoguwei/README.md)：X1 已建 371 个节点。校园、居住与商业混合用水，工作日、周末和假期对照。作为中型综合算例。
 - 金门：目标 1000～2500 个节点。多城镇输配水、分区加压与调蓄，后续扩展为虚拟供水企业运行环境。
 - 厦门岛：保留既有示意和 OSM 算例，优先用于密集城区 GIS、道路交叉与复杂拓扑专项，暂不另建完整在线数据库。
 

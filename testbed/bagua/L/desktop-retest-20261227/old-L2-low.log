@@ -1,0 +1,11 @@
+LOAD repeat 0.1 Link PRV_N  35.24  AT TIME 7:00:00
+Link PRV_N  29.24  AT TIME 23:00:00
+Link PRV_S  36.78  AT TIME 7:00:00
+Link PRV_S  30.78  AT TIME 23:00:00
+DIFF []
+runtime.inc ApplyReport(added: 0, updated: 0, same: 37, skipped: 0, failed: 0, issues: [], unchanged: true) edited true true result true message none accuracy 1e-05
+DIFF []
+runtime.inc ApplyReport(added: 0, updated: 0, same: 37, skipped: 0, failed: 0, issues: [], unchanged: true) edited true true result true message none accuracy 1e-05
+DIFF ["ACCURACY"]
+changed.inc ApplyReport(added: 0, updated: 1, same: 36, skipped: 0, failed: 0, issues: [], unchanged: false) edited true true result false message 运行参数已写入当前工程，尚未保存。旧结果已失效，请重新计算。 accuracy 2e-05
+END

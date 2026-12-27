@@ -1,0 +1,2 @@
+[PATTERNS]
+TEST 0.5 0.7

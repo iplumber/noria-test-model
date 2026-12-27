@@ -1,0 +1,54 @@
+junction ["用水模式": "PATTERN", "漏点系数": "EMITTER", "基本需水量": "DEMAND", "编号": "ID", "高程": "ELEV"]
+pipe ["管径": "DIAM", "管长": "LENGTH", "初始状态": "STATUS", "编号": "ID", "粗糙系数": "ROUGH", "下游节点": "NODE2", "局部水头损失": "LOSS", "上游节点": "NODE1"]
+pointvalve ["水头损失曲线编号": "无", "口径": "DIAM", "状态": "STATUS", "调节阀设定值": "TARGET", "流量设定": "无", "编号": "ID", "全开局部水头损失系数": "LOSS", "节流水损系数": "THROTTLE", "出口管段": "OUTLET", "进口管段": "INLET", "开度百分比": "无", "阀门种类": "KIND", "高程": "ELEV"]
+pump ["速度": "无", "扬程曲线": "CURVE", "上游节点": "NODE1", "初始状态": "无", "相对转速模式": "PATTERN", "下游节点": "NODE2", "功率": "无", "编号": "ID"]
+reservoir ["水库水位": "HEAD", "编号": "ID"]
+tank ["底高程": "BOTTOM", "最低水位": "MINLVL", "编号": "ID", "初始水深": "INIT", "最小容积": "MINVOL", "直径": "DIAM", "最高水位": "MAXLVL"]
+valve ["阀门种类": "TYPE", "阀门设定": "SETTING", "口径": "DIAM", "局部水头损失": "LOSS", "编号": "ID", "上游节点": "NODE1", "初始状态": "无", "下游节点": "NODE2"]
+SHP NetworkSHPBatchOutcome(addedPoints: 109, updatedPoints: 0, addedJunctions: 107, addedReservoirs: 1, addedTanks: 1, updatedJunctions: 0, updatedReservoirs: 0, updatedTanks: 0, skippedJunctions: 0, skippedReservoirs: 0, skippedTanks: 0, addedPipes: 151, updatedPipes: 0, skippedPipes: 0, createdEnds: 0, farEnds: 0, farBeyond: 0, missingNodes: 0, sameNodeEnds: 0, shortPipes: 0, typeMismatches: 0, overlongIdentifiers: 0, unparsedDiameters: 0, coordinateMismatches: 0, skippedPoints: 0, skippedNoCoordinate: 0, skippedNoIdentifier: 0, skippedByMode: 0, duplicateIdentifiers: 0, duplicatePoints: 0, duplicatePipes: 0, addedValves: 5, updatedValves: 0, addedPumps: 3, updatedPumps: 0, skippedByChoice: 0, missingValveKind: 0, undeterminedCalculation: 0, pumpMissingDrive: 0, directionUnconfirmed: 0, pendingReview: 0, deviceConflicts: 0, stationPumps: 0, unparsedDeviceNumbers: 0, addedLineValves: 2, updatedLineValves: 0, addedLinePumps: 3, updatedLinePumps: 0, skippedLineLinks: 0, convertedPointValves: 0, keptLineValves: 2, issues: [], warnings: []) nodes 112 links 156 bends 278
+DIRECTION [("GV103", "notRequired"), ("GV104", "notRequired"), ("BV120", "notRequired")]
+SHP NetworkSHPBatchOutcome(addedPoints: 0, updatedPoints: 109, addedJunctions: 0, addedReservoirs: 0, addedTanks: 0, updatedJunctions: 107, updatedReservoirs: 1, updatedTanks: 1, skippedJunctions: 0, skippedReservoirs: 0, skippedTanks: 0, addedPipes: 0, updatedPipes: 151, skippedPipes: 0, createdEnds: 0, farEnds: 0, farBeyond: 0, missingNodes: 0, sameNodeEnds: 0, shortPipes: 0, typeMismatches: 0, overlongIdentifiers: 0, unparsedDiameters: 0, coordinateMismatches: 0, skippedPoints: 0, skippedNoCoordinate: 0, skippedNoIdentifier: 0, skippedByMode: 0, duplicateIdentifiers: 0, duplicatePoints: 0, duplicatePipes: 0, addedValves: 0, updatedValves: 5, addedPumps: 0, updatedPumps: 3, skippedByChoice: 0, missingValveKind: 0, undeterminedCalculation: 0, pumpMissingDrive: 0, directionUnconfirmed: 0, pendingReview: 0, deviceConflicts: 0, stationPumps: 0, unparsedDeviceNumbers: 0, addedLineValves: 0, updatedLineValves: 2, addedLinePumps: 0, updatedLinePumps: 3, skippedLineLinks: 0, convertedPointValves: 0, keptLineValves: 2, issues: [], warnings: []) nodes 112 links 156 bends 278
+DIRECTION [("GV103", "notRequired"), ("GV104", "notRequired"), ("BV120", "notRequired")]
+TANK before 3.4483868700000224
+before 还有未解析的运行参数：曲线 HF、HV；模式 CLINIC、DEPOT、FOOD、GREEN、HOME、HOTEL、MILL、OTHER、RUNF1、RUNF2、RUNV1、SCHOOL、SHOP。请导入运行参数后再计算。
+TANK after 3.4483868700000224
+after 还有未解析的运行参数：曲线 HF、HV；模式 CLINIC、DEPOT、FOOD、GREEN、HOME、HOTEL、MILL、OTHER、RUNF1、RUNF2、RUNV1、SCHOOL、SHOP。请导入运行参数后再计算。
+PREVIEW STATUS GV103 same true false
+PREVIEW STATUS GV104 same true false
+PREVIEW STATUS BV120 same true false
+PREVIEW CONTROLS PRV_N added true false
+PREVIEW CONTROLS PRV_N added true false
+PREVIEW CONTROLS PRV_S added true false
+PREVIEW CONTROLS PRV_S added true false
+PREVIEW REPORT NODES added true false
+PREVIEW REPORT LINKS added true false
+CTRL after LINK PRV_N 35.24 AT TIME 7:00
+LINK PRV_N 29.24 AT TIME 23:00
+LINK PRV_S 36.78 AT TIME 7:00
+LINK PRV_S 30.78 AT TIME 23:00
+RUNTIME ApplyReport(added: 6, updated: 25, same: 6, skipped: 0, failed: 0, issues: [], unchanged: false) remaining ok
+PREVIEW STATUS GV103 same true false
+PREVIEW STATUS GV104 same true false
+PREVIEW STATUS BV120 same true false
+PREVIEW CONTROLS PRV_N same true false
+PREVIEW CONTROLS PRV_N same true false
+PREVIEW CONTROLS PRV_S same true false
+PREVIEW CONTROLS PRV_S same true false
+PREVIEW REPORT NODES same true false
+PREVIEW REPORT LINKS same true false
+CTRL after LINK PRV_N 35.24 AT TIME 7:00
+LINK PRV_N 29.24 AT TIME 23:00
+LINK PRV_S 36.78 AT TIME 7:00
+LINK PRV_S 30.78 AT TIME 23:00
+RUNTIME ApplyReport(added: 0, updated: 0, same: 37, skipped: 0, failed: 0, issues: [], unchanged: true) remaining ok
+ZONE nil
+ZONE nil
+BILL 24159 true 
+SCADA Optional("已写入压力计 10 台。已写入流量计 23 台") 
+OBS pressure ok
+OBS flow ok
+CHECK first 24159 10 23 278
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.05256009101867676, prepDiskWriteSeconds: 
+CHECK again 24159 10 23 278
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.05381596088409424, prepDiskWriteSeconds: 
+END

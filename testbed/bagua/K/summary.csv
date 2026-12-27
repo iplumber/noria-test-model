@@ -1,0 +1,9 @@
+case,crs,nodes,links,bends,max_xy_m,times,ep30_supplied_m3,max_engines_m,max_engines_Lps,ep22_vs_source,ep30_vs_source
+K1-low-6000,32644,103,144,265,0.0,97,5999.99997,4e-05,0.000388,identical,identical
+K1-low-6000,4326,103,144,265,7.4e-05,97,5999.99997,4e-05,0.000388,identical,identical
+K1-high-15000,32644,103,144,265,0.0,97,14999.999921,8.2e-05,0.00032,identical,identical
+K1-high-15000,4326,103,144,265,7.4e-05,97,14999.999921,8.2e-05,0.00032,identical,identical
+K2-low-6000,32644,112,156,278,0.0,97,6012.298449,5e-05,0.000448,identical,identical
+K2-low-6000,4326,112,156,278,7.4e-05,97,6012.298449,5e-05,0.000448,identical,identical
+K2-high-15000,32644,112,156,278,0.0,97,15036.961746,7.5e-05,0.000315,identical,identical
+K2-high-15000,4326,112,156,278,7.4e-05,97,15036.961746,7.5e-05,0.000315,identical,identical

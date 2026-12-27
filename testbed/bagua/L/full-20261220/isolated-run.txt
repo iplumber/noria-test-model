@@ -1,0 +1,123 @@
+L-high-15000
+high-gis.enp 112 148 276 max bend offset m 0.0
+high-equipment.enp 112 156 278 max bend offset m 0.0
+N max delta (7.468458429826796e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+N max delta (7.468458429826796e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+high-demand.enp 112 156 278 max bend offset m 0.0
+high-demand.enp 24159 meters matched, 91 nodes assigned OTHER m3 900
+nodes changed spatial assignments 0
+meters changed spatial assignments 0
+max vertex offset m 0
+high-demand.enp 7 rings loaded; IDs, levels and parents match; membership rows 0
+raw replay 91/91, cross-zone 311, net L 13200000 [('H1', 763002), ('H2', 4840961), ('H3', 4116452), ('L1', 1271038), ('L2', 2208547)]
+high-first.enp 112 156 278 max bend offset m 0.0
+high-first.enp 24159 meters matched, 91 nodes assigned OTHER m3 900
+nodes changed spatial assignments 0
+meters changed spatial assignments 0
+max vertex offset m 0
+high-first.enp 7 rings loaded; IDs, levels and parents match; membership rows 0
+raw replay 91/91, cross-zone 311, net L 13200000 [('H1', 763002), ('H2', 4840961), ('H3', 4116452), ('L1', 1271038), ('L2', 2208547)]
+flow 2136 observations and timestamps match
+pressure 816 observations and timestamps match
+desktop all SCADA 2952 [('L/s', 7.054687500840373e-06), ('m', 2.3010253897837174e-06)]
+desktop holdout SCADA 72 [('L/s', 8.233642567745392e-07), ('m', 2.0190429665944976e-06)]
+N max delta (6.340357040102163e-05, 47700, 'J7771908228')
+L max delta (0.0004718730331401133, 59400, 'BAL')
+balance ['I2-high-15000', 'ep22', 15036.966828462093, 14100.000000026303, 936.9618850524087, 3.44838687000002, -0.0016842013314019282, 197.18809583653925, 23.0956416920353, 56.6527309655211, 1.5926003932983743, 1616.2305961875345, 0.00025754161470104, 0.006627584713116667] max DMA L/s 0.00040032364561870537
+first22.inp ep22 N export-I2, desktop-I2, desktop-export [7.623416139779238e-05, 7.530706970015899e-05, 6.345996838064139e-05]
+first22.inp ep22 L export-I2, desktop-I2, desktop-export [0.0004361364289902081, 0.00031475527628388456, 0.0004705272366483104]
+ep22 all SCADA 2952 [('L/s', 0.0004707925869900098), ('m', 2.4875872405516475e-05)]
+ep22 holdout SCADA 72 [('L/s', 1.4069248001291612e-05), ('m', 2.258784299868921e-05)]
+balance ['I2-high-15000', 'ep30', 15036.961738060258, 14100.000000026303, 936.9619036865591, 3.44838687000002, -0.0001748574063699793, 197.18595401539883, 23.0956410765986, 56.652730964695, 1.5926002320273844, 1616.2304698150344, 1.7791597721972252e-05, 9.204802273912223e-06] max DMA L/s 6.628237938066661e-06
+first22.inp ep30 N export-I2, desktop-I2, desktop-export [2.1266451994961244e-06, 1.9071020744831912e-06, 3.881855619169983e-06]
+first22.inp ep30 L export-I2, desktop-I2, desktop-export [1.8576123519853383e-05, 7.273683451103352e-06, 1.8520555033374464e-05]
+ep30 all SCADA 2952 [('L/s', 1.8807771219986336e-05), ('m', 1.5759412974603038e-06)]
+ep30 holdout SCADA 72 [('L/s', 1.158574598036921e-06), ('m', 1.5759412974603038e-06)]
+network.enp 112 156 278 max bend offset m 0.0
+network.enp 24159 meters matched, 91 nodes assigned OTHER m3 900
+nodes changed spatial assignments 0
+meters changed spatial assignments 0
+max vertex offset m 0
+network.enp 7 rings loaded; IDs, levels and parents match; membership rows 0
+raw replay 91/91, cross-zone 311, net L 13200000 [('H1', 763002), ('H2', 4840961), ('H3', 4116452), ('L1', 1271038), ('L2', 2208547)]
+flow 2136 observations and timestamps match
+pressure 816 observations and timestamps match
+identical NRTS after reopen
+desktop all SCADA 2952 [('L/s', 7.054687500840373e-06), ('m', 2.3010253897837174e-06)]
+desktop holdout SCADA 72 [('L/s', 8.233642567745392e-07), ('m', 2.0190429665944976e-06)]
+N max delta (7.468459399717631e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+balance ['I2-high-15000', 'ep22', 15036.966584282069, 14100.000000026303, 936.9618880019196, 3.44838687000002, -0.001287346024691714, 197.18753267657243, 23.0956363400894, 56.6527309655784, 1.59260012871796, 1616.230585540972, 0.00025754161470104, 0.005983599871110299] max DMA L/s 0.00042262953798921643
+network_epanet22.inp ep22 N export-I2, desktop-I2, desktop-export [0.0, 7.530706970015899e-05, 7.530706970015899e-05]
+network_epanet22.inp ep22 L export-I2, desktop-I2, desktop-export [0.0, 0.00031475527628388456, 0.00031475527628388456]
+ep22 all SCADA 2952 [('L/s', 0.00027348211399669253), ('m', 3.915715259950048e-05)]
+ep22 holdout SCADA 72 [('L/s', 2.9061048799405853e-05), ('m', 3.915715259950048e-05)]
+balance ['I2-high-15000', 'ep30', 15036.961744691052, 14100.000000026303, 936.9619035746091, 3.44838687000002, -0.00018289848675968225, 197.18596543510827, 23.0956410648841, 56.6527309649664, 1.5926002446921415, 1616.2304701158741, 9.133631902358275e-06, 2.398862752207189e-05] max DMA L/s 6.702717078255205e-06
+network_epanet22.inp ep30 N export-I2, desktop-I2, desktop-export [2.627706400915031e-06, 1.9071020744831912e-06, 2.5144350956907147e-06]
+network_epanet22.inp ep30 L export-I2, desktop-I2, desktop-export [1.104684489017238e-05, 7.273683451103352e-06, 1.2538396859440581e-05]
+ep30 all SCADA 2952 [('L/s', 7.285626992370453e-06), ('m', 8.580760990639646e-07)]
+ep30 holdout SCADA 72 [('L/s', 4.866544003334639e-07), ('m', 4.966139002249292e-07)]
+L-low-6000
+low-gis.enp 112 148 276 max bend offset m 0.0
+low-equipment.enp 112 156 278 max bend offset m 0.0
+N max delta (5.039702039510985e-05, 73800, 'J7771908228')
+L max delta (0.0004477171470398389, 46800, 'BAL')
+N max delta (5.039702039510985e-05, 73800, 'J7771908228')
+L max delta (0.0004477171470398389, 46800, 'BAL')
+low-demand.enp 112 156 278 max bend offset m 0.0
+low-demand.enp 24159 meters matched, 91 nodes assigned OTHER m3 210
+nodes changed spatial assignments 0
+meters changed spatial assignments 0
+max vertex offset m 0
+low-demand.enp 7 rings loaded; IDs, levels and parents match; membership rows 0
+raw replay 91/91, cross-zone 311, net L 5580000 [('H1', 422587), ('H2', 1758840), ('H3', 1856359), ('L1', 625559), ('L2', 916655)]
+low-first.enp 112 156 278 max bend offset m 0.0
+low-first.enp 24159 meters matched, 91 nodes assigned OTHER m3 210
+nodes changed spatial assignments 0
+meters changed spatial assignments 0
+max vertex offset m 0
+low-first.enp 7 rings loaded; IDs, levels and parents match; membership rows 0
+raw replay 91/91, cross-zone 311, net L 5580000 [('H1', 422587), ('H2', 1758840), ('H3', 1856359), ('L1', 625559), ('L2', 916655)]
+flow 2136 observations and timestamps match
+pressure 816 observations and timestamps match
+desktop all SCADA 2952 [('L/s', 3.980468747499799e-06), ('m', 2.3994140647687345e-06)]
+desktop holdout SCADA 72 [('L/s', 6.878662111020617e-07), ('m', 2.2448730447877097e-06)]
+N max delta (4.535284109863369e-05, 30600, 'J7771908228')
+L max delta (0.00035061498819999315, 35100, 'BAL')
+balance ['I2-low-6000', 'ep22', 6012.305026858664, 5790.000000022558, 222.29873681220846, 4.28731643999988, -0.002743125531385458, 192.68724939915782, 24.829908773705, 58.3529827861994, 0.6095335503738458, 685.1337943820218, 0.0002819350878472404, 0.009033149428678399] max DMA L/s 0.0003999349403331909
+first22.inp ep22 N export-I2, desktop-I2, desktop-export [4.153139560258978e-05, 5.190996250092894e-05, 4.4961454399583545e-05]
+first22.inp ep22 L export-I2, desktop-I2, desktop-export [0.0004225954874899074, 0.00044778202438422454, 0.00035817948231997576]
+ep22 all SCADA 2952 [('L/s', 0.00035785816274014337), ('m', 1.5737588597630747e-05)]
+ep22 holdout SCADA 72 [('L/s', 1.939366407999188e-05), ('m', 1.4636350698538081e-05)]
+balance ['I2-low-6000', 'ep30', 6012.298454604094, 5790.000000022558, 222.29874210286692, 4.28731644000016, -0.0002979604270513432, 192.6848041990609, 24.8299151283896, 58.3529827858468, 0.6095337265577662, 685.1337024873072, 1.3038796755460158e-05, 1.0439096261101845e-05] max DMA L/s 6.739478271455823e-06
+first22.inp ep30 N export-I2, desktop-I2, desktop-export [1.8115947995056558e-06, 1.907154903335595e-06, 3.085705827743368e-06]
+first22.inp ep30 L export-I2, desktop-I2, desktop-export [2.210945213043658e-05, 3.7872489428991685e-06, 2.218263530018305e-05]
+ep30 all SCADA 2952 [('L/s', 2.2379839889730135e-05), ('m', 9.010456949454237e-07)]
+ep30 holdout SCADA 72 [('L/s', 1.2773516502306848e-06), ('m', 8.214090954083986e-07)]
+network.enp 112 156 278 max bend offset m 0.0
+network.enp 24159 meters matched, 91 nodes assigned OTHER m3 210
+nodes changed spatial assignments 0
+meters changed spatial assignments 0
+max vertex offset m 0
+network.enp 7 rings loaded; IDs, levels and parents match; membership rows 0
+raw replay 91/91, cross-zone 311, net L 5580000 [('H1', 422587), ('H2', 1758840), ('H3', 1856359), ('L1', 625559), ('L2', 916655)]
+flow 2136 observations and timestamps match
+pressure 816 observations and timestamps match
+identical NRTS after reopen
+desktop all SCADA 2952 [('L/s', 3.980468747499799e-06), ('m', 2.3994140647687345e-06)]
+desktop holdout SCADA 72 [('L/s', 6.878662111020617e-07), ('m', 2.2448730447877097e-06)]
+N max delta (5.039702039510985e-05, 73800, 'J7771908228')
+L max delta (0.0004477171470398389, 46800, 'BAL')
+balance ['I2-low-6000', 'ep22', 6012.305368431427, 5790.000000022558, 222.29873579509453, 4.28731643999988, -0.00321658558093266, 192.68772281029956, 24.8299072524107, 58.3529827859294, 0.6095353053007089, 685.1338134486589, 0.0003247729798881438, 0.009849199355474712] max DMA L/s 0.0003672407569760283
+network_epanet22.inp ep22 N export-I2, desktop-I2, desktop-export [0.0, 5.190996250092894e-05, 5.190996250092894e-05]
+network_epanet22.inp ep22 L export-I2, desktop-I2, desktop-export [0.0, 0.00044778202438422454, 0.00044778202438422454]
+ep22 all SCADA 2952 [('L/s', 0.00044767194747974415), ('m', 1.779393890188885e-05)]
+ep22 holdout SCADA 72 [('L/s', 3.1159496360011474e-05), ('m', 1.779393890188885e-05)]
+balance ['I2-low-6000', 'ep30', 6012.298448982968, 5790.000000022558, 222.29874211755248, 4.28731644000016, -0.0002712409827399526, 192.68477749454115, 24.8299150514519, 58.3529827859829, 0.6095336036499611, 685.1337021738207, 1.2877080735052e-05, -2.191616015173424e-05] max DMA L/s 6.690411768817128e-06
+network_epanet22.inp ep30 N export-I2, desktop-I2, desktop-export [0.0, 1.907154903335595e-06, 1.907154903335595e-06]
+network_epanet22.inp ep30 L export-I2, desktop-I2, desktop-export [0.0, 3.7872489428991685e-06, 3.7872489428991685e-06]
+ep30 all SCADA 2952 [('L/s', 4.999548099959839e-07), ('m', 4.998665943389824e-07)]
+ep30 holdout SCADA 72 [('L/s', 4.977856402632597e-07), ('m', 4.842506982072337e-07)]
+PASS

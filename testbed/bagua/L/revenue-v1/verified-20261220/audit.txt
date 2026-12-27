@@ -1,0 +1,42 @@
+L-high-15000
+high-cancel.enp 24159 meters matched, 91 nodes zero before allocation OTHER m3 900
+isolate.enp 24159 meters matched, 91 nodes assigned OTHER m3 900
+L-high-15000.enp 24159 meters matched, 91 nodes assigned OTHER m3 900
+Counter({'SUB': 19173, 'DIRECT': 4851, 'MASTER': 135}) zero 1200 311 retained [('H1', 763002), ('H2', 4840961), ('H3', 4116452), ('L1', 1271038), ('L2', 2208547)] max L/s 4.816147480823929e-13
+high-cancel.enp [(3.44838687,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+isolate.enp [(-1253.0,)] [('F1', None, None, None), ('F2', None, None, None), ('V1', None, None, None)] [('BV120', None), ('GV103', None), ('GV104', None), ('PRV_N', None), ('PRV_S', None)]
+L-high-15000.enp [(-1253.0,)] [('F1', None, None, None), ('F2', None, None, None), ('V1', None, None, None)] [('BV120', None), ('GV103', None), ('GV104', None), ('PRV_N', None), ('PRV_S', None)]
+ep22 exit: 1 EN_open(p, argv[1], "bagua22.rpt", ""): 200
+Error 209: illegal node property value -1253 in [TANKS] section:
+  T1	1253	-1253	1	6	24	0
+
+  Error 200: one or more errors in input file
+desktop vs reference 3.0 N max,second,ID (29.634652559094803, 32400, 'UP_N')
+export vs reference 3.0 N max,second,ID (29.634651693745997, 32400, 'UP_N')
+desktop vs reference 3.0 L max,second,ID (80.10123600791661, 21600, 'V1')
+export vs reference 3.0 L max,second,ID (80.1012359552393, 21600, 'V1')
+L-low-6000
+low-cancel.enp 24159 meters matched, 91 nodes zero before allocation OTHER m3 210
+once.enp 24159 meters matched, 91 nodes assigned OTHER m3 210
+L-low-6000.enp 24159 meters matched, 91 nodes assigned OTHER m3 210
+Counter({'SUB': 19173, 'DIRECT': 4851, 'MASTER': 135}) zero 1200 311 retained [('H1', 422587), ('H2', 1758840), ('H3', 1856359), ('L1', 625559), ('L2', 916655)] max L/s 4.815037257799304e-13
+low-cancel.enp [(4.28731644,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+once.enp [(-1253.0,)] [('F1', None, None, None), ('F2', None, None, None), ('V1', None, None, None)] [('BV120', None), ('GV103', None), ('GV104', None), ('PRV_N', None), ('PRV_S', None)]
+L-low-6000.enp [(-1253.0,)] [('F1', None, None, None), ('F2', None, None, None), ('V1', None, None, None)] [('BV120', None), ('GV103', None), ('GV104', None), ('PRV_N', None), ('PRV_S', None)]
+ep22 exit: 1 EN_open(p, argv[1], "bagua22.rpt", ""): 200
+Error 209: illegal node property value -1253 in [TANKS] section:
+  T1	1253	-1253	1	6	24	0
+
+  Error 200: one or more errors in input file
+desktop vs reference 3.0 N max,second,ID (28.21929062986846, 32400, 'UP_S')
+export vs reference 3.0 N max,second,ID (28.2192895842093, 32400, 'UP_S')
+desktop vs reference 3.0 L max,second,ID (72.1123585615228, 35100, 'V1')
+export vs reference 3.0 L max,second,ID (72.1123605058595, 35100, 'V1')
+empty []
+sample [('J1939924903', 0.4518402777777778)]
+sample.enp [(-1253.0,)] [('F1', None, None, None), ('F2', None, None, None), ('V1', None, None, None)] [('BV120', None), ('GV103', None), ('GV104', None), ('PRV_N', None), ('PRV_S', None)]
+empty.enp [(3.44838687,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+mismatch []
+pending []
+mixed []
+Saved desktop equipment and hydraulics: FAIL

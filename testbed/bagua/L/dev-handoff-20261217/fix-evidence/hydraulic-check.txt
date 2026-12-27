@@ -1,0 +1,26 @@
+N max delta (7.468458429826796e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+old-failure Fixed m3/day 14103.103434984 abs 3.103434984
+N max delta (6.511543389819963e-05, 72000, 'S1939924944_7771908223_1')
+L max delta (0.0005124008499367005, 42300, 'BAL')
+old-failure ep22 N max delta, seconds, ID (0.07399025881129973, 31500, 'OUT')
+old-failure ep22 L max delta, seconds, ID (2.9143389621303015, 28800, 'V1')
+old-failure ep30 N max delta, seconds, ID (0.07399034809609617, 31500, 'OUT')
+old-failure ep30 L max delta, seconds, ID (2.914347362505602, 28800, 'V1')
+old-failure FAIL expected FAIL
+accepted Fixed m3/day 14100.000000026 abs 0.000000026
+N max delta (6.219024670173212e-05, 69300, 'J7771908228')
+L max delta (0.0003726711122510329, 39600, 'BAL')
+accepted ep22 N max delta, seconds, ID (7.285436240067611e-05, 72000, 'J7771908228')
+accepted ep22 L max delta, seconds, ID (0.00037895872642002004, 54900, 'BAL')
+accepted ep30 N max delta, seconds, ID (3.2342035041210693e-06, 36000, 'J9832434561')
+accepted ep30 L max delta, seconds, ID (3.6383287298491496e-05, 28800, 'BAL')
+accepted PASS expected PASS
+candidate Fixed m3/day 14100.000000026 abs 0.000000026
+N max delta (7.559852440408577e-05, 30600, 'S1939924944_7771908223_1')
+L max delta (0.00039150298901002856, 59400, 'BAL')
+candidate ep22 N max delta, seconds, ID (9.772639140237516e-05, 34200, 'J9832434561')
+candidate ep22 L max delta, seconds, ID (0.0004043705070000403, 59400, 'BAL')
+candidate ep30 N max delta, seconds, ID (1.3130000059646818e-05, 0, 'T1')
+candidate ep30 L max delta, seconds, ID (0.0001330514143500494, 37800, 'BAL')
+candidate PASS expected PASS

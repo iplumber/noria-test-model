@@ -1,0 +1,6 @@
+dma,zone,nodes,meters,billing_nodes,net_L,exceptions,misplaced_net_L
+H1,high,10,2834,8,763002,0,0
+H2,high,35,8513,28,4840961,0,0
+H3,high,29,5960,26,4116452,0,0
+L1,low,15,2546,12,1271038,153,43748
+L2,low,19,4306,17,2208547,158,42728

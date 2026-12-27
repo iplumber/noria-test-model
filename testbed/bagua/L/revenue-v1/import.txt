@@ -1,0 +1,5 @@
+sample.csv PASS: 147 meters, 39039 net L
+pending.csv PASS: 1 accepted, 2 pending, newest first
+H1-high.csv PASS: 24159 meters, 13200000 net L
+H2-high.csv PASS: 24159 meters, 13260000 net L
+PASS: 12 serial changes; same service IDs and coordinates

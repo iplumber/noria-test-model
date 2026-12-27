@@ -1,0 +1,17 @@
+case,layer,record,field,original,injected,diagnosis,expected_behavior
+D01,junction,56,DEMAND,3.4722222222,,blank_demand,空需水可能按零写入，酒店日量少 300 m³
+D02,junction,58,ELEV,1232.25,,blank_elevation,保留缺失，不应视作海拔零米
+D03,pipe,105,DIAM,150,0.15,diameter_range,同列混入米值，按毫米读取仍是合法数字
+D04,pipe,3,ID,P002,P001,duplicate,默认取消整批；若跳过所有重复，两条记录都跳过
+D05,pipe,104,NODE1,J2032541091,J_NOT_FOUND,missing_NODE1,缺端点跳过该管，食品厂节点无源
+D06,pipe,11,path,567610.48 4785151.98,+6 m E,far_NODE1,起点东移 6 m，编号正确仍连通，应记录偏差
+D07,pipe,77,DIAM,125,DN12O,unparsed_diameter,混入字母 O，跳过该管，酒店节点无源
+D08,pipe,*,prj,32644,missing,missing_crs,缺少投影说明，默认不导入该层
+D09,pipe,*,prj,4326,32644,wrong_crs,实际为经纬度，错误标成米；先查范围再换算
+D10,pipe,38,LENGTH,224.00,2240,length_discrepancy,正管长优先，几何不变也会错十倍
+D11,junction,56,DEMAND,3.4722222222,,blank_demand,空需水可能按零写入，酒店日量少 300 m³
+D11,junction,58,ELEV,1232.25,,blank_elevation,保留缺失，不应视作海拔零米
+D11,pipe,105,DIAM,150,0.15,diameter_range,同列混入米值，按毫米读取仍是合法数字
+D11,pipe,104,NODE1,J2032541091,J_NOT_FOUND,missing_NODE1,缺端点跳过该管，食品厂节点无源
+D11,pipe,11,path,567610.48 4785151.98,+6 m E,far_NODE1,起点东移 6 m，编号正确仍连通，应记录偏差
+D11,pipe,38,LENGTH,224.00,2240,length_discrepancy,正管长优先，几何不变也会错十倍

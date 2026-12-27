@@ -1,0 +1,4 @@
+object,source_unit,original,argument,readback,engine_unit,mode
+T1,m,24,24000.0,24000,m,tank_via_pipe_rule
+T1,m,24,24.0,24,m,tank_length_control
+P001,mm,146,146.0,146,mm,pipe_control

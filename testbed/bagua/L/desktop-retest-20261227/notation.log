@@ -1,0 +1,20 @@
+TANK after 3.4483868700000224
+after ok
+PREVIEW CONTROLS PRV_N same LINK PRV_N 35.24 AT TIME 7:00 true false
+PREVIEW CONTROLS PRV_N same LINK PRV_N 29.24 AT TIME 23:00 true false
+PREVIEW CONTROLS PRV_S same LINK PRV_S 36.78 AT TIME 7:00 true false
+PREVIEW CONTROLS PRV_S same LINK PRV_S 30.78 AT TIME 23:00 true false
+PREVIEW OPTIONS UNITS same LPS true false
+PREVIEW OPTIONS HEADLOSS same H-W true false
+PREVIEW OPTIONS ACCURACY same 1e-05 true false
+PREVIEW OPTIONS EMITTER EXPONENT same 0.5 true false
+CTRL after LINK PRV_N 35.24 AT TIME 7:00
+LINK PRV_N 29.24 AT TIME 23:00
+LINK PRV_S 36.78 AT TIME 7:00
+LINK PRV_S 30.78 AT TIME 23:00
+RUNTIME ApplyReport(added: 0, updated: 0, same: 37, skipped: 0, failed: 0, issues: [], unchanged: true) remaining ok
+CHECK first 24159 10 23 278
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.012364983558654785, prepDiskWriteSeconds 
+CHECK again 24159 10 23 278
+CALC Optional(EPANET3AppUI.RunResult.success(EPANET3AppUI.RunSuccessTiming(totalWallSeconds: 0.012927055358886719, prepDiskWriteSeconds 
+END

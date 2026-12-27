@@ -1,0 +1,5 @@
+object,field,start,end,reference,trial
+P103,HW_C,00:00,24:00,105,135
+P104,HW_C,00:00,24:00,135,130
+GV103,TCV_setting,00:00,24:00,1,22.87525235
+GV103,override,00:00,24:00,OPEN,ACTIVE

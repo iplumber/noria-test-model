@@ -1,0 +1,9 @@
+N max delta (5.039702039510985e-05, 73800, 'J7771908228')
+L max delta (0.0004477171470398389, 46800, 'BAL')
+N max delta (4.535284109863369e-05, 30600, 'J7771908228')
+L max delta (0.00035061498819999315, 35100, 'BAL')
+L-low-6000 2.2 N 97 states, max error 4.153139560258978e-05
+L-low-6000 2.2 L 97 states, max error 0.0004225954874899074
+L-low-6000 3.0 N 97 states, max error 1.8115947995056558e-06
+L-low-6000 3.0 L 97 states, max error 2.210945213043658e-05
+PASS export hydraulics

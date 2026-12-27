@@ -1,0 +1,113 @@
+high-cancel.enp 24159 meters matched, 91 nodes zero before allocation OTHER m3 900
+high-cancel.enp [(3.44838687,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+CASE L-high-15000 high
+first
+high.enp 24159 meters matched, 91 nodes assigned OTHER m3 900
+high.enp [(3.44838687,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+Counter({'SUB': 19173, 'DIRECT': 4851, 'MASTER': 135}) zero 1200 311 retained [('H1', 763002), ('H2', 4840961), ('H3', 4116452), ('L1', 1271038), ('L2', 2208547)] max L/s 4.816147480823929e-13
+desktop
+high.enp 24159 meters matched, 91 nodes assigned OTHER m3 900
+high.enp [(3.44838687,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+Counter({'SUB': 19173, 'DIRECT': 4851, 'MASTER': 135}) zero 1200 311 retained [('H1', 763002), ('H2', 4840961), ('H3', 4116452), ('L1', 1271038), ('L2', 2208547)] max L/s 4.816147480823929e-13
+emitter export max abs at full precision 0.0
+export equipment, controls, emitters and profiles OK, max L/s 4.816147480823929e-13
+N max delta (7.468458429826796e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+N max delta (6.340357040102163e-05, 47700, 'J7771908228')
+L max delta (0.0004718730331401133, 59400, 'BAL')
+L-high-15000 2.2 N 97 states, max error 7.623416139779238e-05
+L-high-15000 2.2 L 97 states, max error 0.0004361364289902081
+L-high-15000 3.0 N 97 states, max error 2.1266451994961244e-06
+L-high-15000 3.0 L 97 states, max error 1.8576123519853383e-05
+PASS export hydraulics
+ep22 exit: 0 
+desktop vs reference 3.0 N max,second,ID (4.429760629420798e-06, 74700, 'J7771908228')
+export vs reference 3.0 N max,second,ID (2.1266451994961244e-06, 72900, 'J7771908228')
+desktop vs reference 3.0 L max,second,ID (1.8789718425837876e-05, 45000, 'BAL')
+export vs reference 3.0 L max,second,ID (1.8576123519853383e-05, 36000, 'BAL')
+CASE L-high-15000 L-high-15000
+first
+L-high-15000.enp 24159 meters matched, 91 nodes assigned OTHER m3 900
+L-high-15000.enp [(3.44838687,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+Counter({'SUB': 19173, 'DIRECT': 4851, 'MASTER': 135}) zero 1200 311 retained [('H1', 763002), ('H2', 4840961), ('H3', 4116452), ('L1', 1271038), ('L2', 2208547)] max L/s 4.816147480823929e-13
+desktop
+L-high-15000.enp 24159 meters matched, 91 nodes assigned OTHER m3 900
+L-high-15000.enp [(3.44838687,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+Counter({'SUB': 19173, 'DIRECT': 4851, 'MASTER': 135}) zero 1200 311 retained [('H1', 763002), ('H2', 4840961), ('H3', 4116452), ('L1', 1271038), ('L2', 2208547)] max L/s 4.816147480823929e-13
+emitter export max abs at full precision 0.0
+export equipment, controls, emitters and profiles OK, max L/s 4.440892098500626e-16
+N max delta (7.468458429826796e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+N max delta (7.468459399717631e-05, 72000, 'J7771908228')
+L max delta (0.000314772275049946, 47700, 'P110')
+L-high-15000 2.2 N 97 states, max error 0.0
+L-high-15000 2.2 L 97 states, max error 0.0
+L-high-15000 3.0 N 97 states, max error 2.627706400915031e-06
+L-high-15000 3.0 L 97 states, max error 1.104684489017238e-05
+PASS export hydraulics
+ep22 exit: 0 
+desktop vs reference 3.0 N max,second,ID (1.9071020744831912e-06, 57600, 'NGV103')
+export vs reference 3.0 N max,second,ID (2.627706400915031e-06, 74700, 'J7771908228')
+desktop vs reference 3.0 L max,second,ID (7.273683451103352e-06, 31500, 'P013')
+export vs reference 3.0 L max,second,ID (1.104684489017238e-05, 74700, 'P062')
+max difference between paths L/s 0.0
+low-cancel.enp 24159 meters matched, 91 nodes zero before allocation OTHER m3 210
+low-cancel.enp [(4.28731644,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+CASE L-low-6000 low
+first
+low.enp 24159 meters matched, 91 nodes assigned OTHER m3 210
+low.enp [(4.28731644,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+Counter({'SUB': 19173, 'DIRECT': 4851, 'MASTER': 135}) zero 1200 311 retained [('H1', 422587), ('H2', 1758840), ('H3', 1856359), ('L1', 625559), ('L2', 916655)] max L/s 4.815037257799304e-13
+desktop
+low.enp 24159 meters matched, 91 nodes assigned OTHER m3 210
+low.enp [(4.28731644,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+Counter({'SUB': 19173, 'DIRECT': 4851, 'MASTER': 135}) zero 1200 311 retained [('H1', 422587), ('H2', 1758840), ('H3', 1856359), ('L1', 625559), ('L2', 916655)] max L/s 4.815037257799304e-13
+emitter export max abs at full precision 1.3877787807814457e-17
+export equipment, controls, emitters and profiles OK, max L/s 4.815037257799304e-13
+N max delta (5.039702039510985e-05, 73800, 'J7771908228')
+L max delta (0.0004477171470398389, 46800, 'BAL')
+N max delta (4.535284109863369e-05, 30600, 'J7771908228')
+L max delta (0.00035061498819999315, 35100, 'BAL')
+L-low-6000 2.2 N 97 states, max error 4.153139560258978e-05
+L-low-6000 2.2 L 97 states, max error 0.0004225954874899074
+L-low-6000 3.0 N 97 states, max error 1.8115947995056558e-06
+L-low-6000 3.0 L 97 states, max error 2.210945213043658e-05
+PASS export hydraulics
+ep22 exit: 0 
+desktop vs reference 3.0 N max,second,ID (2.552557937463007e-06, 33300, 'J1939924957')
+export vs reference 3.0 N max,second,ID (1.8115947995056558e-06, 35100, 'S1939924944_7771908223_1')
+desktop vs reference 3.0 L max,second,ID (1.5670748876317475e-05, 46800, 'BAL')
+export vs reference 3.0 L max,second,ID (2.210945213043658e-05, 72900, 'BAL')
+CASE L-low-6000 L-low-6000
+first
+L-low-6000.enp 24159 meters matched, 91 nodes assigned OTHER m3 210
+L-low-6000.enp [(4.28731644,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+Counter({'SUB': 19173, 'DIRECT': 4851, 'MASTER': 135}) zero 1200 311 retained [('H1', 422587), ('H2', 1758840), ('H3', 1856359), ('L1', 625559), ('L2', 916655)] max L/s 4.815037257799304e-13
+desktop
+L-low-6000.enp 24159 meters matched, 91 nodes assigned OTHER m3 210
+L-low-6000.enp [(4.28731644,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+Counter({'SUB': 19173, 'DIRECT': 4851, 'MASTER': 135}) zero 1200 311 retained [('H1', 422587), ('H2', 1758840), ('H3', 1856359), ('L1', 625559), ('L2', 916655)] max L/s 4.815037257799304e-13
+emitter export max abs at full precision 1.3877787807814457e-17
+export equipment, controls, emitters and profiles OK, max L/s 3.3306690738754696e-16
+N max delta (5.039702039510985e-05, 73800, 'J7771908228')
+L max delta (0.0004477171470398389, 46800, 'BAL')
+N max delta (5.039702039510985e-05, 73800, 'J7771908228')
+L max delta (0.0004477171470398389, 46800, 'BAL')
+L-low-6000 2.2 N 97 states, max error 0.0
+L-low-6000 2.2 L 97 states, max error 0.0
+L-low-6000 3.0 N 97 states, max error 0.0
+L-low-6000 3.0 L 97 states, max error 0.0
+PASS export hydraulics
+ep22 exit: 0 
+desktop vs reference 3.0 N max,second,ID (1.907154903335595e-06, 24300, 'J1939924958')
+export vs reference 3.0 N max,second,ID (0.0, 86400, 'UP_S')
+desktop vs reference 3.0 L max,second,ID (3.7872489428991685e-06, 37800, 'V1')
+export vs reference 3.0 L max,second,ID (0.0, 86400, 'V1')
+max difference between paths L/s 0.0
+sample [('J1939924903', 0.4518402777777778)]
+empty.enp [(3.44838687,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+sample.enp [(3.44838687,)] [('F1', 'HF', 'RUNF1', None), ('F2', 'HF', 'RUNF2', None), ('V1', 'HV', 'RUNV1', None)] [('BV120', 0.3), ('GV103', 0.15), ('GV104', 0.15), ('PRV_N', 0.1), ('PRV_S', 0.1)]
+mismatch []
+pending []
+mixed []
+PASS billing, equipment, saved timeseries, exports and regression controls

@@ -1,0 +1,10 @@
+junction ["漏点系数": "EMITTER", "高程": "ELEV", "用水模式": "PATTERN", "编号": "ID", "基本需水量": "DEMAND"]
+pipe ["管径": "DIAM", "下游节点": "NODE2", "粗糙系数": "ROUGH", "初始状态": "STATUS", "局部水头损失": "LOSS", "上游节点": "NODE1", "编号": "ID", "管长": "LENGTH"]
+pump ["初始状态": "无", "下游节点": "NODE2", "编号": "ID", "相对转速模式": "PATTERN", "扬程曲线": "CURVE", "速度": "无", "上游节点": "NODE1", "功率": "无"]
+reservoir ["水库水位": "HEAD", "编号": "ID"]
+tank ["底高程": "BOTTOM", "初始水深": "INIT", "最小容积": "MINVOL", "编号": "ID", "最低水位": "MINLVL", "最高水位": "MAXLVL", "直径": "DIAM"]
+valve ["阀门设定": "SETTING", "局部水头损失": "LOSS", "初始状态": "无", "下游节点": "NODE2", "阀门种类": "TYPE", "上游节点": "NODE1", "口径": "DIAM", "编号": "ID"]
+SHP NetworkSHPBatchOutcome(addedPoints: 112, updatedPoints: 0, addedJunctions: 110, addedReservoirs: 1, addedTanks: 1, updatedJunctions: 0, updatedReservoirs: 0, updatedTanks: 0, skippedJunctions: 0, skippedReservoirs: 0, skippedTanks: 0, addedPipes: 148, updatedPipes: 0, skippedPipes: 0, createdEnds: 0, farEnds: 0, farBeyond: 0, missingNodes: 0, sameNodeEnds: 0, shortPipes: 0, typeMismatches: 0, overlongIdentifiers: 0, unparsedDiameters: 0, coordinateMismatches: 0, skippedPoints: 0, skippedNoCoordinate: 0, skippedNoIdentifier: 0, skippedByMode: 0, duplicateIdentifiers: 0, duplicatePoints: 0, duplicatePipes: 0, addedValves: 5, updatedValves: 0, addedPumps: 3, updatedPumps: 0, skippedByChoice: 0, missingValveKind: 0, undeterminedCalculation: 0, pumpMissingDrive: 0, directionUnconfirmed: 0, pendingReview: 0, deviceConflicts: 0, stationPumps: 0, unparsedDeviceNumbers: 0, addedLineValves: 5, updatedLineValves: 0, addedLinePumps: 3, updatedLinePumps: 0, skippedLineLinks: 0, convertedPointValves: 0, keptLineValves: 5, issues: [], warnings: ["BV120 保留线阀：两侧不是各接一根普通管", "GV103 保留线阀：待归并节点已有用水模式，GIS 初建时的空需水不能当成可改接节点", "GV104 保留线阀：两侧不是各接一根普通管", "PRV_N 保留线阀：调节阀的压力或流量设定参考面还不能证明与点阀等价", "PRV_S 保留线阀：调节阀的压力或流量设定参考面还不能证明与点阀等价"]) nodes 112 links 156 bends 278
+DIRECTION []
+before 还有未解析的运行参数：曲线 HF、HV；模式 CLINIC、DEPOT、FOOD、GREEN、HOME、HOTEL、MILL、OTHER、RUNF1、RUNF2、RUNV1、SCHOOL、SHOP。请导入运行参数后再计算。
+after 还有未解析的运行参数：曲线 HF、HV；模式 CLINIC、DEPOT、FOOD、GREEN、HOME、HOTEL、MILL、OTHER、RUNF1、RUNF2、RUNV1、SCHOOL、SHOP。请导入运行参数后再计算。
